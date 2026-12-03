@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<style>
+  body{font-family:system-ui,sans-serif;background-image: url('../assets/img/og-image.webp');
+  background-size: cover;      /* Penuhi area tanpa merusak proporsi */
+  background-position: center; /* Posisikan gambar di tengah */
+  background-repeat: no-repeat;/* Hindari pengulangan gambar */margin:0;padding:16px;color:#14361c}
+  .card{max-width:480px;margin:0 auto;background:#fff;  border-radius:14px;padding:20px;box-shadow:0 2px 10px #0002}
+  h2{margin:0 0 14px;color:#1b5e20}
+  label{display:block;font-size:14px;margin:12px 0 4px;font-weight:600}
+  input,select{width:100%;box-sizing:border-box;padding:10px;font-size:16px;border:1px solid #9bb59f;border-radius:8px}
+  button{width:100%;margin-top:18px;padding:12px;font-size:16px;font-weight:700;border:0;border-radius:8px;background:#1b5e20;color:#fff;cursor:pointer}
+  button:disabled{opacity:.6}
+  #err{color:#b3261e;margin-top:10px;font-size:14px}
+  #hasil{display:none;max-width:560px;margin:0 auto;text-align:center}
+  canvas{width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px #0003}
+  .btn2{background:#c9a227;color:#222;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="card" id="formBox">
+  <h2><strong>FORM SURVEI</strong> <br> HARMONI PANORAMA PRODUKTIF</h2>
+  <label>Nama Lengkap Customer</label><input id="nama" autocomplete="off">
+  <label>No. HP Customer</label><input id="hp" type="tel" inputmode="tel" placeholder="0812xxxxxxxx" autocomplete="off">
+  <label>Domisili</label><input id="domisili" autocomplete="off">
+  <label>Jam Survei</label><input id="jam" type="time">
+  <label>Tanggal Survei</label><input id="tanggal" type="date">
+  <label>Nama Marketing</label><input id="marketing" autocomplete="off">
+  <label>Agensi</label><select id="agensi"><option value="">Memuat…</option></select>
+  <button id="btn" onclick="kirim()">Submit</button>
+  <div id="err"></div>
+</div>
+
+<div id="hasil">
+  <canvas id="poster"></canvas>
+  <button class="btn2" onclick="unduh()">Unduh Poster (PNG)</button>
+  <button onclick="location.reload()">Isi Survei Baru</button>
+</div>
+
+<script>
+  // Area QR pada poster (piksel, poster 1086 x 1448) dan posisi teks di kotak hijau
+  const QR_AREA = {x: 339, y: 578, size: 408};
+  const TEKS = {cx: 543, y1: 1228, y2: 1282};
+  let namaFile = 'poster';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbxG6D9KJJHvfQXtQv1-da1nZX2hRuet4s24zFSENmUgS8a11OnMGhcjUuAw4mbshmM/exec'; // URL deployment A (Execute as: Me, Anyone)
+
+  const now = new Date(), p = n => String(n).padStart(2, '0');
+  document.getElementById('tanggal').value = now.getFullYear() + '-' + p(now.getMonth() + 1) + '-' + p(now.getDate());
+  document.getElementById('jam').value = p(now.getHours()) + ':' + p(now.getMinutes());
+
+  // Daftar agensi: ubah/tambah nama di sini
+  const DAFTAR_AGENSI = [
+    'Agensi A',
+    'Agensi B',
+    'Agensi C'
+  ];
+  document.getElementById('agensi').innerHTML = '<option value="">— Pilih agensi —</option>' +
+    DAFTAR_AGENSI.map(a => '<option>' + a.replace(/</g, '&lt;') + '</option>').join('');
+
+  function kirim() {
+    const f = {};
+    ['nama', 'hp', 'domisili', 'jam', 'tanggal', 'marketing', 'agensi'].forEach(k => f[k] = document.getElementById(k).value);
+    const btn = document.getElementById('btn'), err = document.getElementById('err');
+    err.textContent = '';
+    if (Object.values(f).some(v => !v.trim())) { err.textContent = 'Semua kolom wajib diisi.'; return; }
+    btn.disabled = true; btn.textContent = 'Menyimpan…';
+    // Tanpa header Content-Type khusus agar tidak memicu preflight CORS
+    fetch(API_URL, { method: 'POST', body: JSON.stringify(f) })
+      .then(r => r.json())
+      .then(r => { if (!r.ok) throw new Error(r.error || 'Gagal menyimpan.'); gambarPoster(r.url, f); })
+      .catch(e => { err.textContent = e.message; btn.disabled = false; btn.textContent = 'Submit'; });
+  }
+
+  function gambarPoster(url, f) {
+    const img = new Image();
+    img.onload = () => {
+      const c = document.getElementById('poster'), ctx = c.getContext('2d');
+      c.width = img.width; c.height = img.height;
+      ctx.drawImage(img, 0, 0);
+
+      const qr = qrcode(0, 'M'); qr.addData(url); qr.make();
+      const n = qr.getModuleCount(), A = QR_AREA;
+      const mod = Math.floor((A.size - 36) / n), tot = mod * n;
+      const ox = A.x + Math.round((A.size - tot) / 2), oy = A.y + Math.round((A.size - tot) / 2);
+      ctx.fillStyle = '#000';
+      for (let r = 0; r < n; r++) for (let q = 0; q < n; q++) if (qr.isDark(r, q)) ctx.fillRect(ox + q * mod, oy + r * mod, mod, mod);
+
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#ffffff'; ctx.font = 'bold 44px Georgia, serif';
+      ctx.fillText(fit(ctx, f.nama, 780), TEKS.cx, TEKS.y1);
+      ctx.fillStyle = '#f3d36b'; ctx.font = '30px Georgia, serif';
+      ctx.fillText(tglIndo(f.tanggal) + ' · ' + f.jam, TEKS.cx, TEKS.y2);
+
+      namaFile = 'poster-' + f.nama.trim().replace(/[^\w]+/g, '-');
+      document.getElementById('formBox').style.display = 'none';
+      document.getElementById('hasil').style.display = 'block';
+      window.scrollTo(0, 0);
+    };
+    img.onerror = () => { document.getElementById('err').textContent = 'poster-template.jpg tidak ditemukan di folder yang sama.'; };
+    img.src = 'poster-template.jpg';
+  }
+
+  function fit(ctx, t, max) { while (ctx.measureText(t).width > max && t.length > 3) t = t.slice(0, -2) + '…'; return t; }
+  function tglIndo(s) {
+    const b = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+    const [y, m, d] = s.split('-'); return +d + ' ' + b[+m - 1] + ' ' + y;
+  }
+  function unduh() {
+    const a = document.createElement('a');
+    a.download = namaFile + '.png'; a.href = document.getElementById('poster').toDataURL('image/png'); a.click();
+  }
+</script>
+</body>
+</html>
