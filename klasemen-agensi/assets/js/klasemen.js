@@ -28,10 +28,10 @@ onSnapshot(query(collection(db, "agensi"), orderBy("createdAt", "asc")), (snap) 
   document.getElementById("list").innerHTML = rows.map((r, i) => `
     <li class="grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-3 rounded-2xl p-3 ring-1 md:grid-cols-[4rem_1fr_6rem_6rem_6rem_7rem] md:gap-0 md:p-0 ${i === 0 ? "bg-mustard-400/10 ring-mustard-400/60" : "bg-white/5 ring-white/10"}">
       <span class="grid size-9 place-items-center rounded-full text-sm font-bold md:mx-auto md:my-3 md:size-10 ${BADGE[i] || "bg-white/10 text-white"}">${i + 1}</span>
-      <span class="flex min-w-0 items-center gap-3 md:py-3">
+      <span class="flex min-w-0 items-center gap-2 sm:gap-3 md:py-3">
         ${r.logo
-          ? `<img src="${esc(r.logo)}" alt="logo agensi" class="size-10 shrink-0 rounded-full  object-contain p-1  md:size-11" onerror="this.style.display='none'">`
-          : `<span class="grid size-10 shrink-0 place-items-center rounded-full bg-deepteal-700 font-bold ring-2 ring-mustard-500/60 md:size-11">${esc(r.nama[0].toUpperCase())}</span>`}
+          ? `<img src="${esc(r.logo)}" alt="Logo ${esc(r.nama)}" width="40" height="40" loading="lazy" decoding="async" class="size-8 shrink-0 object-contain sm:size-9 md:size-10" onerror="this.style.display='none'">`
+          : `<span class="grid size-8 shrink-0 place-items-center rounded-full bg-deepteal-700 text-xs font-bold ring-2 ring-mustard-500/60 sm:size-9 sm:text-sm md:size-10">${esc(r.nama[0].toUpperCase())}</span>`}
         <span class="truncate text-sm font-bold sm:text-base">${esc(r.nama)}</span>
       </span>
       <span class="text-right md:order-last md:py-3 md:text-center"><b class="text-2xl text-mustard-300">${r.total}</b></span>
