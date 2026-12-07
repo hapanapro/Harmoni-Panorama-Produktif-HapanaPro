@@ -20,7 +20,7 @@ onSnapshot(query(collection(db, "agensi"), orderBy("createdAt", "asc")), (snap) 
   empty.hidden = rows.length > 0;
 
   const sum = (k) => rows.reduce((n, r) => n + r[k], 0);
-  document.getElementById("stats").innerHTML = [["Agensi", rows.length], ["Total unit", sum("total")], ["Lunas", sum("lunas")]]
+  document.getElementById("stats").innerHTML = [["Agensi", rows.length], ["Total unit", sum("total")], ["Total Lunas", sum("lunas")]]
     .map(([l, v]) => `<div class="rounded-xl bg-white/5 p-3 text-center ring-1 ring-white/10">
       <div class="text-xl font-bold text-mustard-300 sm:text-2xl">${v}</div>
       <div class="mt-0.5 text-[11px] text-deepteal-200 sm:text-xs">${l}</div></div>`).join("");
@@ -34,7 +34,7 @@ onSnapshot(query(collection(db, "agensi"), orderBy("createdAt", "asc")), (snap) 
           : `<span class="grid size-8 shrink-0 place-items-center rounded-full bg-deepteal-700 text-xs font-bold ring-2 ring-mustard-500/60 sm:size-9 sm:text-sm md:size-10">${esc(r.nama[0].toUpperCase())}</span>`}
         <span class="truncate text-sm font-bold sm:text-base">${esc(r.nama)}</span>
       </span>
-      <span class="text-right md:order-last md:py-3 md:text-center"><b class="text-2xl text-mustard-300">${r.total}</b></span>
+      <span class="text-right md:order-last md:py-3 md:text-center"><b class="text-2xl text-mustard-300">${r.total} </b></span>
       <span class="col-span-3 grid grid-cols-3 gap-2 md:contents">${stat("BOOKING", r.bf)}${stat("DP", r.dp)}${stat("Lunas", r.lunas)}</span>
     </li>`).join("");
 });
