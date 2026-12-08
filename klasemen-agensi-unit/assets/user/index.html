@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin Klasemen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/css/style.css">
+</head>
+<body class="min-h-screen bg-deepteal-900 font-serif text-white">
+  <main class="mx-auto max-w-2xl space-y-6 px-4 py-10">
+    <h1 class="text-2xl font-bold">Admin klasemen <span class="text-mustard-500 text-xl sm:3xl">Per Unit</span></h1>
+
+    <form id="login" class="glass space-y-3">
+      <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+      <div class="field"><label for="pass">Password</label><input id="pass" type="password" required></div>
+      <p id="err" class="text-sm text-red-300"></p>
+      <button class="btn-primary">Masuk</button>
+    </form>
+
+    <section id="panel" hidden class="space-y-6">
+      <form id="f" class="glass grid grid-cols-3 gap-3">
+        <div class="field col-span-3"><label for="nama">Nama agensi</label><input id="nama" required></div>
+        <div class="field col-span-3"><label for="logo">URL logo (opsional)</label><input id="logo" type="url"></div>
+        <div class="field"><label for="bf">BF</label><input id="bf" type="number" min="0" step="1" value="0" required></div>
+        <div class="field"><label for="dp">DP</label><input id="dp" type="number" min="0" step="1" value="0" required></div>
+        <div class="field"><label for="lunas">Lunas</label><input id="lunas" type="number" min="0" step="1" value="0" required></div>
+        <div class="col-span-3 flex flex-wrap gap-2">
+          <button id="save" class="btn-primary">Tambah agensi</button>
+          <button id="cancel" type="button" hidden class="btn-outline">Batal edit</button>
+          <button id="out" type="button" class="btn-outline ml-auto">Keluar</button>
+        </div>
+      </form>
+      <ul id="rows" class="space-y-2"></ul>
+    </section>
+  </main>
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>
