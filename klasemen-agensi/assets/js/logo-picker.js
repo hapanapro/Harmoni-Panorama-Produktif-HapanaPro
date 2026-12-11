@@ -1,7 +1,12 @@
 const BASE_URL = "https://hapanapro.com/klasemen-agensi/assets/logo-agent/";
 
 // Ganti dengan nama file logo kamu (tanpa "-icon.webp")
-const LOGOS = ["berkahR", "agensi-dua", "agensi-tiga"];
+const LOGOS = [
+    "berkahR",
+    "bhinneka",
+    "jbr",
+    "juaraR",
+];
 
 const input = document.getElementById("logo"); // sesuaikan dengan id input kamu
 const urlOf = (name) => `${BASE_URL}${name}-icon.webp`;
@@ -21,7 +26,7 @@ preview.className = "pointer-events-none absolute right-3 top-1/2 h-10 w-10 -tra
 
 // Daftar logo
 const list = document.createElement("div");
-list.className = "absolute left-0 right-0 top-full z-50 mt-2 hidden max-h-72 grid-cols-3 gap-2 overflow-y-auto rounded-xl border border-gray-200 bg-black p-3 shadow-xl sm:grid-cols-4";
+list.className = "absolute left-0 right-0 top-full z-50 mt-2 hidden max-h-72 grid-cols-3 gap-2 overflow-y-auto rounded-xl border border-gray-200 bg-white p-3 shadow-xl sm:grid-cols-4";
 wrap.append(preview, list);
 
 function updatePreview() {
