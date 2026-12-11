@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hapanapro.com/artikel/sitemap-artikel.xml
