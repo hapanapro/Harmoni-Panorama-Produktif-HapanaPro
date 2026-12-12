@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu tempat jeda di akhir pekan](../soft-selling-karyawan/)
-*   [Untuk Anda yang penat dengan macet dan layar kerja](../cerita-karyawan/)
-*   [Cek fakta dulu sebelum karyawan kota membeli kavling](../cek-fakta-karyawan/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-karyawan/)
+*   [Untuk Anda yang penat dengan macet dan layar kerja](https://hapanapro.com/harmonipanoramaproduktif/cerita-karyawan/)
+*   [Cek fakta dulu sebelum karyawan kota membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

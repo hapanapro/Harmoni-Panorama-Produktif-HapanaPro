@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang selama ini hanya bisa membeli buah di pinggir jalan](../cerita-pecinta-durian/)
-*   [Cek fakta dulu sebelum pecinta durian membeli kavling](../cek-fakta-pecinta-durian/)
-*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](../perbandingan-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang selama ini hanya bisa membeli buah di pinggir jalan](https://hapanapro.com/harmonipanoramaproduktif/cerita-pecinta-durian/)
+*   [Cek fakta dulu sebelum pecinta durian membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pecinta-durian/)
+*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -1,4 +1,4 @@
-![Kebun Produktif di Bogor: Durian, Petai, sampai Rambutan](../../assets/img/artikel/kebun-produktif-durian-bogor.webp)
+![Kebun Produktif di Bogor: Durian, Petai, sampai Rambutan](https://hapanapro.com/assets/img/artikel/kebun-produktif-durian-bogor.webp)
 
 Membayangkan memetik buah dari tanah sendiri memang menyenangkan. Di HAPANAPRO, kebunnya sudah memiliki tanaman siap panen sehingga Anda tidak memulai dari lahan yang benar-benar kosong.
 
@@ -15,7 +15,7 @@ Jenis dan jumlah tanaman di tiap kavling sebaiknya dipastikan langsung saat surv
 
 Anda tidak harus jadi petani untuk mulai. Kenali dulu tanaman yang ada, bersihkan gulma secara rutin, beri pupuk organik sesuai kebutuhan, pangkas cabang kering, dan pastikan air tidak menggenang di sekitar akar. Periksa daun dan batang untuk mendeteksi hama lebih awal.
 
-![Suasana Kebun Produktif di Bogor: Durian, Petai, sampai Rambutan](../../assets/img/artikel/kebun-produktif-durian-bogor.webp)
+![Suasana Kebun Produktif di Bogor: Durian, Petai, sampai Rambutan](https://hapanapro.com/assets/img/artikel/kebun-produktif-durian-bogor.webp)
 
 ## Kalau tidak bisa sering datang
 

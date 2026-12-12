@@ -70,7 +70,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Checklist survei untuk penikmat alam](../checklist-survei-wisata-alam/)
-*   [Hitung dulu: simulasi kavling untuk penikmat alam](../simulasi-harga-wisata-alam/)
-*   [Lihat panoramanya langsung sebelum memilih sudut pemandangan milik sendiri](../ajakan-survei-wisata-alam/)
-*   [Semua halaman](../)
+*   [Checklist survei untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-wisata-alam/)
+*   [Hitung dulu: simulasi kavling untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-wisata-alam/)
+*   [Lihat panoramanya langsung sebelum memilih sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

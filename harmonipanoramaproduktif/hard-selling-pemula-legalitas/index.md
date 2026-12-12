@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](../soft-selling-pemula-legalitas/)
-*   [Untuk Anda yang takut salah beli tanah](../cerita-pemula-legalitas/)
-*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](../cek-fakta-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-pemula-legalitas/)
+*   [Untuk Anda yang takut salah beli tanah](https://hapanapro.com/harmonipanoramaproduktif/cerita-pemula-legalitas/)
+*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

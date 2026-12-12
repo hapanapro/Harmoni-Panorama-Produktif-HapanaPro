@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk penikmat alam](../hard-selling-wisata-alam/)
-*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](../soft-selling-wisata-alam/)
-*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](../cerita-wisata-alam/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-wisata-alam/)
+*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-wisata-alam/)
+*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](https://hapanapro.com/harmonipanoramaproduktif/cerita-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

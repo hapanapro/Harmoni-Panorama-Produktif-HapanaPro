@@ -188,7 +188,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](../ajakan-survei-persiapan-pensiun/)
-*   [Belum punya rencana tempat menikmati masa pensiun? Saatnya punya kebun tenang untuk hari tua](../solusi-persiapan-pensiun/)
-*   [POV: akhir pekan Anda dimulai di kebun tenang untuk hari tua](../viral-pov-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-persiapan-pensiun/)
+*   [Belum punya rencana tempat menikmati masa pensiun? Saatnya punya kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
+*   [POV: akhir pekan Anda dimulai di kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

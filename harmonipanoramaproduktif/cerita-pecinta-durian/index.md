@@ -48,7 +48,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pecinta durian membeli kavling](../cek-fakta-pecinta-durian/)
-*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](../perbandingan-pecinta-durian/)
-*   [Checklist survei untuk pecinta durian](../checklist-survei-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pecinta durian membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pecinta-durian/)
+*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pecinta-durian/)
+*   [Checklist survei untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

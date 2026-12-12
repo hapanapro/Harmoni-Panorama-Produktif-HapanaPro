@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Hubungi Kami
+[Beranda](https://hapanapro.com/) / Hubungi Kami
 
 Kami siap membantu
 

@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu suasana kebun durian yang bisa Anda lihat sendiri](../soft-selling-pecinta-durian/)
-*   [Untuk Anda yang selama ini hanya bisa membeli buah di pinggir jalan](../cerita-pecinta-durian/)
-*   [Cek fakta dulu sebelum pecinta durian membeli kavling](../cek-fakta-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-pecinta-durian/)
+*   [Untuk Anda yang selama ini hanya bisa membeli buah di pinggir jalan](https://hapanapro.com/harmonipanoramaproduktif/cerita-pecinta-durian/)
+*   [Cek fakta dulu sebelum pecinta durian membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](../soft-selling-persiapan-pensiun/)
-*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](../cerita-persiapan-pensiun/)
-*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](../cek-fakta-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-persiapan-pensiun/)
+*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](https://hapanapro.com/harmonipanoramaproduktif/cerita-persiapan-pensiun/)
+*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

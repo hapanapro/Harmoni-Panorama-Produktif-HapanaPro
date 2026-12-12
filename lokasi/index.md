@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Lokasi
+[Beranda](https://hapanapro.com/) / Lokasi
 
 Temukan kami
 
@@ -32,17 +30,13 @@ Peta lokasi
 
 Peta di bawah menunjukkan area Kampung Karang Mulya, Desa Selawangi, Tanjungsari, Bogor Timur. Gunakan tombol rute untuk navigasi dari titik keberangkatan Anda.
 
-[Petunjuk Rute](https://maps.app.goo.gl/zspgMjWweWfUE48fA) [Buka di Google Maps](https://maps.app.goo.gl/zspgMjWweWfUE48fA) [![whatsapp-icon](../assets/img/whatsapp-icon.svg) Minta Share Location](https://wa.me/628211999881?text=Halo%2C%20mohon%20share%20location%20dan%20petunjuk%20arah%20menuju%20Harmoni%20Panorama%20Produktif.)
+[Petunjuk Rute](https://maps.app.goo.gl/zspgMjWweWfUE48fA) [Buka di Google Maps](https://maps.app.goo.gl/zspgMjWweWfUE48fA) [![whatsapp-icon](https://hapanapro.com/assets/img/whatsapp-icon.svg) Minta Share Location](https://wa.me/628211999881?text=Halo%2C%20mohon%20share%20location%20dan%20petunjuk%20arah%20menuju%20Harmoni%20Panorama%20Produktif.)
 
 Alamat lengkap
 
 ## Alamat Proyek
 
-**Harmoni Panorama Produktif**  
-Project ke-15 PT Harmoni Group Indonesia  
-Kampung Karang Mulya, Desa Selawangi  
-Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur)  
-Provinsi Jawa Barat, 16840
+**Harmoni Panorama Produktif** Project ke-15 PT Harmoni Group Indonesia Kampung Karang Mulya, Desa Selawangi Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur) Provinsi Jawa Barat, 16840
 
 WhatsApp
 
@@ -52,9 +46,9 @@ Email
 
 [hapanapro@gmail.com](mailto:hapanapro@gmail.com)
 
-Ingin melihat posisi kavling di dalam kawasan? Buka [halaman siteplan](../siteplan/) atau lihat [galeri foto kawasan](../gallery/).
+Ingin melihat posisi kavling di dalam kawasan? Buka [halaman siteplan](https://hapanapro.com/siteplan/) atau lihat [galeri foto kawasan](https://hapanapro.com/gallery/).
 
-![Pemandangan gunung dari lokasi Harmoni Panorama Produktif di Tanjungsari, Bogor Timur](../assets/img/view-gunung.webp)
+![Pemandangan gunung dari lokasi Harmoni Panorama Produktif di Tanjungsari, Bogor Timur](https://hapanapro.com/assets/img/view-gunung.webp)
 
 Akses
 
@@ -131,15 +125,13 @@ Meski berada di kawasan sejuk pegunungan, kebutuhan sehari-hari tetap terjangkau
     Belanja kebutuhan sehari-hari.
     
 
-![](../assets/img/gallery-08.webp)
-
 Masterpiece alam
 
 ## Karakter Alam Kawasan
 
 Panorama untuk dinikmati, kebun produktif untuk dimiliki. Seluruh kavling memiliki karakter view yang sama, yaitu panorama pegunungan yang berlayer-layer.
 
-[Lihat Galeri](../gallery/)
+[Lihat Galeri](https://hapanapro.com/gallery/)
 
 *   ### View gunung
     
@@ -178,7 +170,7 @@ Kawasan berada pada Zona Kuning / PP3.
 
 Dokumen dapat diperiksa di kantor pusat Harmoni Group.
 
-SHM adalah dasar kepemilikan tanah. Pemanfaatan tanah tetap mengikuti tata ruang, peruntukan, perizinan, dan ketentuan yang berlaku. Pelajari selengkapnya di [halaman Tentang](../tentang/) dan [FAQ](../faq/).
+SHM adalah dasar kepemilikan tanah. Pemanfaatan tanah tetap mengikuti tata ruang, peruntukan, perizinan, dan ketentuan yang berlaku. Pelajari selengkapnya di [halaman Tentang](https://hapanapro.com/tentang/) dan [FAQ](https://hapanapro.com/faq/).
 
 Pertanyaan umum
 
@@ -216,9 +208,7 @@ Bagaimana cara melihat lokasi secara langsung?
 
 Jadwalkan survei lokasi melalui formulir di halaman ini atau hubungi WhatsApp 0821-1999-881. Dokumen dapat diperiksa di kantor pusat Harmoni Group.
 
-Pertanyaan lain tentang harga dan booking? Lihat [FAQ lengkap](../faq/).
-
-![](../assets/img/survei-bg.webp)
+Pertanyaan lain tentang harga dan booking? Lihat [FAQ lengkap](https://hapanapro.com/faq/).
 
 Lihat langsung
 

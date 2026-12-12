@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk calon pensiunan](../hard-selling-persiapan-pensiun/)
-*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](../soft-selling-persiapan-pensiun/)
-*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](../cerita-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-persiapan-pensiun/)
+*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-persiapan-pensiun/)
+*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](https://hapanapro.com/harmonipanoramaproduktif/cerita-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

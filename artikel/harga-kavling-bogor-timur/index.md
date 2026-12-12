@@ -1,4 +1,4 @@
-![Harga tanah Bogor Timur HAPANAPRO: Cash dan Cicilan 3–6 Bulan](../../assets/img/artikel/harga-tanah-bogor-timur.webp)
+![Harga tanah Bogor Timur HAPANAPRO: Cash dan Cicilan 3–6 Bulan](https://hapanapro.com/assets/img/artikel/harga-tanah-bogor-timur.webp)
 
 Supaya mudah menghitung anggaran, berikut harga tanah HAPANAPRO per Desember 2026. Ada lima blok bernama batu permata.
 
@@ -92,7 +92,7 @@ Rp16.200.000
 
 Rp10.933.333
 
-![Suasana Harga tanah Bogor Timur HAPANAPRO: Cash dan Cicilan 3–6 Bulan](../../assets/img/artikel/harga-tanah-bogor-timur.jpg)
+![Suasana Harga tanah Bogor Timur HAPANAPRO: Cash dan Cicilan 3–6 Bulan](https://hapanapro.com/assets/img/artikel/harga-tanah-bogor-timur.jpg)
 
 ## Simulasi cicilan 6 bulan (100 m²)
 

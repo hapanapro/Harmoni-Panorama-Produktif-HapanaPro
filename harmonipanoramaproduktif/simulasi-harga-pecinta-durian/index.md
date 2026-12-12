@@ -188,7 +188,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih suasana kebun durian yang bisa Anda lihat sendiri](../ajakan-survei-pecinta-durian/)
-*   [Selama ini hanya bisa membeli buah di pinggir jalan? Saatnya punya suasana kebun durian yang bisa Anda lihat sendiri](../solusi-pecinta-durian/)
-*   [POV: akhir pekan Anda dimulai di suasana kebun durian yang bisa Anda lihat sendiri](../viral-pov-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Lihat panoramanya langsung sebelum memilih suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-pecinta-durian/)
+*   [Selama ini hanya bisa membeli buah di pinggir jalan? Saatnya punya suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
+*   [POV: akhir pekan Anda dimulai di suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

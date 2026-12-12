@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](../hard-selling-pemula-legalitas/)
-*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](../soft-selling-pemula-legalitas/)
-*   [Untuk Anda yang takut salah beli tanah](../cerita-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-pemula-legalitas/)
+*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-pemula-legalitas/)
+*   [Untuk Anda yang takut salah beli tanah](https://hapanapro.com/harmonipanoramaproduktif/cerita-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

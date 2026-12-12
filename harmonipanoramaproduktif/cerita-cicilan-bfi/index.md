@@ -110,7 +110,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pembeli cicilan 1 sampai 4 tahun membeli kavling](../cek-fakta-cicilan-bfi/)
-*   [Membandingkan kavling? Ini poin penting bagi pembeli cicilan 1 sampai 4 tahun](../perbandingan-cicilan-bfi/)
-*   [Checklist survei untuk pembeli cicilan 1 sampai 4 tahun](../checklist-survei-cicilan-bfi/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pembeli cicilan 1 sampai 4 tahun membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-cicilan-bfi/)
+*   [Membandingkan kavling? Ini poin penting bagi pembeli cicilan 1 sampai 4 tahun](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-cicilan-bfi/)
+*   [Checklist survei untuk pembeli cicilan 1 sampai 4 tahun](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-cicilan-bfi/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

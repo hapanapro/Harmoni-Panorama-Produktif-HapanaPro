@@ -66,7 +66,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Selama ini hanya bisa membeli buah di pinggir jalan? Saatnya punya suasana kebun durian yang bisa Anda lihat sendiri](../solusi-pecinta-durian/)
-*   [POV: akhir pekan Anda dimulai di suasana kebun durian yang bisa Anda lihat sendiri](../viral-pov-pecinta-durian/)
-*   [Kavling mulai Rp49 juta untuk pecinta durian](../hard-selling-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Selama ini hanya bisa membeli buah di pinggir jalan? Saatnya punya suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
+*   [POV: akhir pekan Anda dimulai di suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-pecinta-durian/)
+*   [Kavling mulai Rp49 juta untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -48,7 +48,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum karyawan kota membeli kavling](../cek-fakta-karyawan/)
-*   [Membandingkan kavling? Ini poin penting bagi karyawan kota](../perbandingan-karyawan/)
-*   [Checklist survei untuk karyawan kota](../checklist-survei-karyawan/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum karyawan kota membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-karyawan/)
+*   [Membandingkan kavling? Ini poin penting bagi karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-karyawan/)
+*   [Checklist survei untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

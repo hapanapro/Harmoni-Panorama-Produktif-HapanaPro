@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](../viral-pov-pemula-legalitas/)
-*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](../hard-selling-pemula-legalitas/)
-*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](../soft-selling-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-pemula-legalitas/)
+*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-pemula-legalitas/)
+*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

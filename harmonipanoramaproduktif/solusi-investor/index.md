@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di aset tanah dengan legalitas yang bisa dicek](../viral-pov-investor/)
-*   [Kavling mulai Rp49 juta untuk pencari aset](../hard-selling-investor/)
-*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](../soft-selling-investor/)
-*   [Semua halaman](../)
+*   [POV: akhir pekan Anda dimulai di aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-investor/)
+*   [Kavling mulai Rp49 juta untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-investor/)
+*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

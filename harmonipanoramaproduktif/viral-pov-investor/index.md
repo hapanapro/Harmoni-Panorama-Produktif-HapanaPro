@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk pencari aset](../hard-selling-investor/)
-*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](../soft-selling-investor/)
-*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](../cerita-investor/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-investor/)
+*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-investor/)
+*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](https://hapanapro.com/harmonipanoramaproduktif/cerita-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

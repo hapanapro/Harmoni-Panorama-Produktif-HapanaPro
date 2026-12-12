@@ -66,7 +66,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Penat dengan macet dan layar kerja? Saatnya punya tempat jeda di akhir pekan](../solusi-karyawan/)
-*   [POV: akhir pekan Anda dimulai di tempat jeda di akhir pekan](../viral-pov-karyawan/)
-*   [Kavling mulai Rp49 juta untuk karyawan kota](../hard-selling-karyawan/)
-*   [Semua halaman](../)
+*   [Penat dengan macet dan layar kerja? Saatnya punya tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
+*   [POV: akhir pekan Anda dimulai di tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-karyawan/)
+*   [Kavling mulai Rp49 juta untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

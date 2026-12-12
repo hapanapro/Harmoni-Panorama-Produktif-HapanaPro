@@ -188,7 +188,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih pembelian yang dipahami sebelum dibayar](../ajakan-survei-pemula-legalitas/)
-*   [Takut salah beli tanah? Saatnya punya pembelian yang dipahami sebelum dibayar](../solusi-pemula-legalitas/)
-*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](../viral-pov-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Lihat panoramanya langsung sebelum memilih pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-pemula-legalitas/)
+*   [Takut salah beli tanah? Saatnya punya pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
+*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

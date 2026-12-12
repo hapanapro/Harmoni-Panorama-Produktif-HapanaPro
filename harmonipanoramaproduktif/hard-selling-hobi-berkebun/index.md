@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu lahan mulai ±100 m² untuk berkebun](../soft-selling-hobi-berkebun/)
-*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](../cerita-hobi-berkebun/)
-*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](../cek-fakta-hobi-berkebun/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-hobi-berkebun/)
+*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](https://hapanapro.com/harmonipanoramaproduktif/cerita-hobi-berkebun/)
+*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-hobi-berkebun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

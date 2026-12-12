@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu lahan untuk rencana second home](../soft-selling-second-home/)
-*   [Untuk Anda yang butuh suasana lain di luar rumah utama](../cerita-second-home/)
-*   [Cek fakta dulu sebelum pemilik second home membeli kavling](../cek-fakta-second-home/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-second-home/)
+*   [Untuk Anda yang butuh suasana lain di luar rumah utama](https://hapanapro.com/harmonipanoramaproduktif/cerita-second-home/)
+*   [Cek fakta dulu sebelum pemilik second home membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-second-home/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

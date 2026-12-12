@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](../soft-selling-wisata-alam/)
-*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](../cerita-wisata-alam/)
-*   [Cek fakta dulu sebelum penikmat alam membeli kavling](../cek-fakta-wisata-alam/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-wisata-alam/)
+*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](https://hapanapro.com/harmonipanoramaproduktif/cerita-wisata-alam/)
+*   [Cek fakta dulu sebelum penikmat alam membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

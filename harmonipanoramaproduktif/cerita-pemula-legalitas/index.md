@@ -48,7 +48,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](../cek-fakta-pemula-legalitas/)
-*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](../perbandingan-pemula-legalitas/)
-*   [Checklist survei untuk pembeli tanah pertama](../checklist-survei-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pemula-legalitas/)
+*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pemula-legalitas/)
+*   [Checklist survei untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

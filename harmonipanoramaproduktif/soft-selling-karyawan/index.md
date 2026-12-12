@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang penat dengan macet dan layar kerja](../cerita-karyawan/)
-*   [Cek fakta dulu sebelum karyawan kota membeli kavling](../cek-fakta-karyawan/)
-*   [Membandingkan kavling? Ini poin penting bagi karyawan kota](../perbandingan-karyawan/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang penat dengan macet dan layar kerja](https://hapanapro.com/harmonipanoramaproduktif/cerita-karyawan/)
+*   [Cek fakta dulu sebelum karyawan kota membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-karyawan/)
+*   [Membandingkan kavling? Ini poin penting bagi karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

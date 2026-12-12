@@ -50,7 +50,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](../perbandingan-second-home/)
-*   [Checklist survei untuk pemilik second home](../checklist-survei-second-home/)
-*   [Hitung dulu: simulasi kavling untuk pemilik second home](../simulasi-harga-second-home/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-second-home/)
+*   [Checklist survei untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-second-home/)
+*   [Hitung dulu: simulasi kavling untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-second-home/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

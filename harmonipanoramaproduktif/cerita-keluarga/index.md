@@ -48,7 +48,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum keluarga muda membeli kavling](../cek-fakta-keluarga/)
-*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](../perbandingan-keluarga/)
-*   [Checklist survei untuk keluarga muda](../checklist-survei-keluarga/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum keluarga muda membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-keluarga/)
+*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-keluarga/)
+*   [Checklist survei untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk pencinta kebun](../hard-selling-hobi-berkebun/)
-*   [Pelan-pelan saja, kenali dulu lahan mulai ±100 m² untuk berkebun](../soft-selling-hobi-berkebun/)
-*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](../cerita-hobi-berkebun/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-hobi-berkebun/)
+*   [Pelan-pelan saja, kenali dulu lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-hobi-berkebun/)
+*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](https://hapanapro.com/harmonipanoramaproduktif/cerita-hobi-berkebun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

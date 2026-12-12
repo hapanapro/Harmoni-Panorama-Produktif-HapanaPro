@@ -113,7 +113,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk pembeli cicilan 1 sampai 4 tahun](../hard-selling-cicilan-bfi/)
-*   [Pelan-pelan saja, kenali dulu kavling dengan angsuran tetap](../soft-selling-cicilan-bfi/)
-*   [Untuk Anda yang ingin punya tanah tapi dananya belum penuh](../cerita-cicilan-bfi/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk pembeli cicilan 1 sampai 4 tahun](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-cicilan-bfi/)
+*   [Pelan-pelan saja, kenali dulu kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-cicilan-bfi/)
+*   [Untuk Anda yang ingin punya tanah tapi dananya belum penuh](https://hapanapro.com/harmonipanoramaproduktif/cerita-cicilan-bfi/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

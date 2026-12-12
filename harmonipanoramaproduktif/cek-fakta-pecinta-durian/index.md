@@ -50,7 +50,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](../perbandingan-pecinta-durian/)
-*   [Checklist survei untuk pecinta durian](../checklist-survei-pecinta-durian/)
-*   [Hitung dulu: simulasi kavling untuk pecinta durian](../simulasi-harga-pecinta-durian/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pecinta-durian/)
+*   [Checklist survei untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pecinta-durian/)
+*   [Hitung dulu: simulasi kavling untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pecinta-durian/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

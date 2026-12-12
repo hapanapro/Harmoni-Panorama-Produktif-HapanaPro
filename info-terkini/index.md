@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Info Terkini
+[Beranda](https://hapanapro.com/) / Info Terkini
 
 Kabar dari kawasan
 
@@ -8,7 +6,7 @@ Kabar dari kawasan
 
 Informasi pengembangan kawasan, fasilitas, dan layanan untuk calon pemilik.
 
-![Kebun Durian Siap Panen](../assets/img/kebun-durian.webp)
+![Kebun Durian Siap Panen](https://hapanapro.com/assets/img/kebun-durian.webp)
 
 Konsep Produktif
 
@@ -16,7 +14,7 @@ Konsep Produktif
 
 Gambaran lahan produktif yang dapat dilihat langsung saat survei lokasi.
 
-![Fasilitas Kawasan Dikembangkan](../assets/img/fasilitas-kolam.webp)
+![Fasilitas Kawasan Dikembangkan](https://hapanapro.com/assets/img/fasilitas-kolam.webp)
 
 Fasilitas
 
@@ -24,7 +22,7 @@ Fasilitas
 
 Kolam renang, playground, taman, mushola, toilet, dan monumen ikonik air mancur teko durian.
 
-![Infrastruktur & Utilitas Kawasan](../assets/img/infrastruktur.webp)
+![Infrastruktur & Utilitas Kawasan](https://hapanapro.com/assets/img/infrastruktur.webp)
 
 Infrastruktur
 
@@ -32,7 +30,7 @@ Infrastruktur
 
 Jalan cor, drainase hebel, tiang listrik, lampu solar cell, patok batas, one gate system, dan security PSO.
 
-![Lima Blok Batu Permata](../assets/img/blok-diamond.webp)
+![Lima Blok Batu Permata](https://hapanapro.com/assets/img/blok-diamond.webp)
 
 Pilihan Blok
 
@@ -40,7 +38,7 @@ Pilihan Blok
 
 Diamond, Ruby, Zamrud, Sapphire, dan Ametis, dengan pilihan skema pembayaran yang fleksibel.
 
-![Cek Dokumen Sebelum Transaksi](../assets/img/legalitas.webp)
+![Cek Dokumen Sebelum Transaksi](https://hapanapro.com/assets/img/legalitas.webp)
 
 Legalitas
 
@@ -48,7 +46,7 @@ Legalitas
 
 Dokumen tersedia dan dapat diperiksa di kantor pusat Harmoni Group.
 
-![Survei Lokasi Terbuka](../assets/img/survei-bg.webp)
+![Survei Lokasi Terbuka](https://hapanapro.com/assets/img/survei-bg.webp)
 
 Survei
 

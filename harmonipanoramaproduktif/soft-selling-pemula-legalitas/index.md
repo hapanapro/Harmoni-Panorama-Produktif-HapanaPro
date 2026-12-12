@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang takut salah beli tanah](../cerita-pemula-legalitas/)
-*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](../cek-fakta-pemula-legalitas/)
-*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](../perbandingan-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang takut salah beli tanah](https://hapanapro.com/harmonipanoramaproduktif/cerita-pemula-legalitas/)
+*   [Cek fakta dulu sebelum pembeli tanah pertama membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-pemula-legalitas/)
+*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

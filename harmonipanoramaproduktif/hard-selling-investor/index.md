@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](../soft-selling-investor/)
-*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](../cerita-investor/)
-*   [Cek fakta dulu sebelum pencari aset membeli kavling](../cek-fakta-investor/)
-*   [Semua halaman](../)
+*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-investor/)
+*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](https://hapanapro.com/harmonipanoramaproduktif/cerita-investor/)
+*   [Cek fakta dulu sebelum pencari aset membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

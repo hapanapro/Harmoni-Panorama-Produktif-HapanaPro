@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](../cerita-persiapan-pensiun/)
-*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](../cek-fakta-persiapan-pensiun/)
-*   [Membandingkan kavling? Ini poin penting bagi calon pensiunan](../perbandingan-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang belum punya rencana tempat menikmati masa pensiun](https://hapanapro.com/harmonipanoramaproduktif/cerita-persiapan-pensiun/)
+*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-persiapan-pensiun/)
+*   [Membandingkan kavling? Ini poin penting bagi calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

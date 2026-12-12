@@ -70,7 +70,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Checklist survei untuk karyawan kota](../checklist-survei-karyawan/)
-*   [Hitung dulu: simulasi kavling untuk karyawan kota](../simulasi-harga-karyawan/)
-*   [Lihat panoramanya langsung sebelum memilih tempat jeda di akhir pekan](../ajakan-survei-karyawan/)
-*   [Semua halaman](../)
+*   [Checklist survei untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-karyawan/)
+*   [Hitung dulu: simulasi kavling untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-karyawan/)
+*   [Lihat panoramanya langsung sebelum memilih tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

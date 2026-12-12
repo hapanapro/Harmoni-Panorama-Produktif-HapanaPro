@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](../cerita-wisata-alam/)
-*   [Cek fakta dulu sebelum penikmat alam membeli kavling](../cek-fakta-wisata-alam/)
-*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](../perbandingan-wisata-alam/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang selalu harus antre dan menyewa untuk menikmati pemandangan](https://hapanapro.com/harmonipanoramaproduktif/cerita-wisata-alam/)
+*   [Cek fakta dulu sebelum penikmat alam membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-wisata-alam/)
+*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

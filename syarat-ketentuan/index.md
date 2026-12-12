@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Syarat & Ketentuan
+[Beranda](https://hapanapro.com/) / Syarat & Ketentuan
 
 Ketentuan penggunaan dan pembelian
 
@@ -69,4 +67,4 @@ Kami dapat memperbarui ketentuan ini sewaktu-waktu. Versi terbaru selalu tersedi
 
 WhatsApp/telepon 0821-1999-881 atau email hapanapro@gmail.com.
 
-Ada pertanyaan tentang halaman ini? Hubungi kami melalui halaman [Kontak](../kontak/).
+Ada pertanyaan tentang halaman ini? Hubungi kami melalui halaman [Kontak](https://hapanapro.com/kontak/).

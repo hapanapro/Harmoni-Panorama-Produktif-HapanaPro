@@ -48,7 +48,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum penikmat alam membeli kavling](../cek-fakta-wisata-alam/)
-*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](../perbandingan-wisata-alam/)
-*   [Checklist survei untuk penikmat alam](../checklist-survei-wisata-alam/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum penikmat alam membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-wisata-alam/)
+*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-wisata-alam/)
+*   [Checklist survei untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

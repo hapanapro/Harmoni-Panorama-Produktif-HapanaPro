@@ -50,7 +50,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](../perbandingan-keluarga/)
-*   [Checklist survei untuk keluarga muda](../checklist-survei-keluarga/)
-*   [Hitung dulu: simulasi kavling untuk keluarga muda](../simulasi-harga-keluarga/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-keluarga/)
+*   [Checklist survei untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-keluarga/)
+*   [Hitung dulu: simulasi kavling untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

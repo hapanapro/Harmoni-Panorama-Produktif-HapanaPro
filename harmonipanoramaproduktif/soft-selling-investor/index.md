@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](../cerita-investor/)
-*   [Cek fakta dulu sebelum pencari aset membeli kavling](../cek-fakta-investor/)
-*   [Membandingkan kavling? Ini poin penting bagi pencari aset](../perbandingan-investor/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang ingin menyimpan uang dalam bentuk aset nyata](https://hapanapro.com/harmonipanoramaproduktif/cerita-investor/)
+*   [Cek fakta dulu sebelum pencari aset membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-investor/)
+*   [Membandingkan kavling? Ini poin penting bagi pencari aset](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -50,7 +50,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](../perbandingan-wisata-alam/)
-*   [Checklist survei untuk penikmat alam](../checklist-survei-wisata-alam/)
-*   [Hitung dulu: simulasi kavling untuk penikmat alam](../simulasi-harga-wisata-alam/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-wisata-alam/)
+*   [Checklist survei untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-wisata-alam/)
+*   [Hitung dulu: simulasi kavling untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

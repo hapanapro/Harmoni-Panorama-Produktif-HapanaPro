@@ -70,7 +70,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Checklist survei untuk calon pensiunan](../checklist-survei-persiapan-pensiun/)
-*   [Hitung dulu: simulasi kavling untuk calon pensiunan](../simulasi-harga-persiapan-pensiun/)
-*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](../ajakan-survei-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Checklist survei untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-persiapan-pensiun/)
+*   [Hitung dulu: simulasi kavling untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-persiapan-pensiun/)
+*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

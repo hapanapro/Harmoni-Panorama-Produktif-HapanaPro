@@ -66,7 +66,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Takut salah beli tanah? Saatnya punya pembelian yang dipahami sebelum dibayar](../solusi-pemula-legalitas/)
-*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](../viral-pov-pemula-legalitas/)
-*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](../hard-selling-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Takut salah beli tanah? Saatnya punya pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
+*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-pemula-legalitas/)
+*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

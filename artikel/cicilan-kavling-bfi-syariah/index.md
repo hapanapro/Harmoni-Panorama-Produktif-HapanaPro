@@ -1,4 +1,4 @@
-![Cicilan tanah lewat BFI Syariah: Tenor 1–4 Tahun](../../assets/img/artikel/cicilan-tanah-bfi-syariah.webp)
+![Cicilan tanah lewat BFI Syariah: Tenor 1–4 Tahun](https://hapanapro.com/assets/img/artikel/cicilan-tanah-bfi-syariah.webp)
 
 Ingin mencicil lebih panjang? Selain cash dan cicilan developer, tersedia pembiayaan lewat PT BFI Finance Indonesia (BFI Syariah) dengan angsuran tetap sampai lunas. Menurut surat edaran developer (29 November 2026), skema ini tidak mengenakan bunga, sita, denda, maupun penalty. Baca akad dan pastikan ketentuan tersebut tertulis sebelum tanda tangan.
 
@@ -70,7 +70,7 @@ Simulasi Ametis memakai plafon Rp50 juta, sedangkan harga cash 100 m² Rp49 juta
 
 Anda perlu memiliki mobil keluaran minimal 2015. Semua jenis mobil diterima kecuali mobil listrik.
 
-![Suasana Cicilan tanah lewat BFI Syariah: Tenor 1–4 Tahun](../../assets/img/artikel/cicilan-tanah-bfi-syariah.webp)
+![Suasana Cicilan tanah lewat BFI Syariah: Tenor 1–4 Tahun](https://hapanapro.com/assets/img/artikel/cicilan-tanah-bfi-syariah.webp)
 
 ## Dokumen yang disiapkan
 

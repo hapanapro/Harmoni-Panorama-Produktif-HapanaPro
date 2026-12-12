@@ -48,7 +48,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pemilik second home membeli kavling](../cek-fakta-second-home/)
-*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](../perbandingan-second-home/)
-*   [Checklist survei untuk pemilik second home](../checklist-survei-second-home/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pemilik second home membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-second-home/)
+*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-second-home/)
+*   [Checklist survei untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-second-home/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

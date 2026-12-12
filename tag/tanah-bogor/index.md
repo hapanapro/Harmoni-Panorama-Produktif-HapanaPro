@@ -46,43 +46,33 @@ Total 6 bulan
 
 Diamond
 
-Rp94 jt  
-Rp20.266.667 × 3
+Rp94 jt Rp20.266.667 × 3
 
-Rp99 jt  
-Rp10.716.667 × 6
+Rp99 jt Rp10.716.667 × 6
 
 Ruby
 
-Rp84 jt  
-Rp17.933.333 × 3
+Rp84 jt Rp17.933.333 × 3
 
-Rp89 jt  
-Rp9.550.000 × 6
+Rp89 jt Rp9.550.000 × 6
 
 Zamrud
 
-Rp74 jt  
-Rp15.600.000 × 3
+Rp74 jt Rp15.600.000 × 3
 
-Rp79 jt  
-Rp8.383.333 × 6
+Rp79 jt Rp8.383.333 × 6
 
 Sapphire
 
-Rp64 jt  
-Rp13.266.667 × 3
+Rp64 jt Rp13.266.667 × 3
 
-Rp69 jt  
-Rp7.216.667 × 6
+Rp69 jt Rp7.216.667 × 6
 
 Ametis
 
-Rp54 jt  
-Rp10.933.333 × 3
+Rp54 jt Rp10.933.333 × 3
 
-Rp59 jt  
-Rp6.050.000 × 6
+Rp59 jt Rp6.050.000 × 6
 
 Booking Rp5 juta dan DP 30%, lalu angsuran per bulan. Kavling hook tambah Rp5 juta. Harga dan stok mengikuti price list resmi terbaru; tidak semua blok tentu sudah dibuka.
 

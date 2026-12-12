@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](../cerita-hobi-berkebun/)
-*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](../cek-fakta-hobi-berkebun/)
-*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](../perbandingan-hobi-berkebun/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang hobi berkebun tapi halaman rumah sempit](https://hapanapro.com/harmonipanoramaproduktif/cerita-hobi-berkebun/)
+*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-hobi-berkebun/)
+*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-hobi-berkebun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

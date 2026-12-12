@@ -50,7 +50,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](../perbandingan-pemula-legalitas/)
-*   [Checklist survei untuk pembeli tanah pertama](../checklist-survei-pemula-legalitas/)
-*   [Hitung dulu: simulasi kavling untuk pembeli tanah pertama](../simulasi-harga-pemula-legalitas/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-pemula-legalitas/)
+*   [Checklist survei untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pemula-legalitas/)
+*   [Hitung dulu: simulasi kavling untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pemula-legalitas/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

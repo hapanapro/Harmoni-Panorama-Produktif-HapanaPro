@@ -1,4 +1,4 @@
-![Panorama alam kawasan Harmoni Panorama Produktif dengan konsep kebun durian](../../assets/img/hero-2.webp)
+![Panorama alam kawasan Harmoni Panorama Produktif dengan konsep kebun durian](https://hapanapro.com/assets/img/hero-2.webp)
 
 Harmoni Panorama Produktif · Bogor Timur
 
@@ -6,14 +6,13 @@ Harmoni Panorama Produktif · Bogor Timur
 
 Mungkin sekarang waktunya mulai mempertimbangkan kepemilikan lahan—sebuah aset nyata yang dapat direncanakan pemanfaatannya untuk masa depan.
 
-[Konsultasi & Jadwalkan Survei ↗](https://wa.me/6282310779907?text=Halo%20HAPANA%2C%20saya%20tertarik%20dengan%20informasi%20kavling.%20Saya%20ingin%20konsultasi%20dan%20menjadwalkan%20survei%20lokasi.) [Lihat informasi kawasan](#tentang)
+[Konsultasi & Jadwalkan Survei ↗](https://wa.me/6282310779907?text=Halo%20HAPANA%2C%20saya%20tertarik%20dengan%20informasi%20kavling.%20Saya%20ingin%20konsultasi%20dan%20menjadwalkan%20survei%20lokasi.) [Lihat informasi kawasan](https://hapanapro.com/page/aset-riil-masa-tua/#tentang)
 
 Kepemilikan lahan tetap perlu disesuaikan dengan kebutuhan, kemampuan, dan pemeriksaan dokumen secara cermat.
 
 Brand line
 
-Panorama untuk dinikmati,  
-kebun produktif untuk dimiliki.
+Panorama untuk dinikmati, kebun produktif untuk dimiliki.
 
 Bayangkan masa depan
 

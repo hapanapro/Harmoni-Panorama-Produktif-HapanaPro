@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Kontak
+[Beranda](https://hapanapro.com/) / Kontak
 
 Mari berbincang
 
@@ -18,7 +16,7 @@ Untuk informasi blok, price list terbaru, ketersediaan unit, dan jadwal survei l
 
 Lokasi ProyekKampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat 16840
 
-[Jadwalkan Survei via WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20menjadwalkan%20survei%20ke%20Harmoni%20Panorama%20Produktif.) [Kirim Pesan lewat Formulir](../hubungi-kami/)
+[Jadwalkan Survei via WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20menjadwalkan%20survei%20ke%20Harmoni%20Panorama%20Produktif.) [Kirim Pesan lewat Formulir](https://hapanapro.com/hubungi-kami/)
 
 ### Survei lokasi
 

@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk keluarga muda](../hard-selling-keluarga/)
-*   [Pelan-pelan saja, kenali dulu kebun keluarga milik sendiri](../soft-selling-keluarga/)
-*   [Untuk Anda yang bingung mengajak anak ke ruang terbuka](../cerita-keluarga/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-keluarga/)
+*   [Pelan-pelan saja, kenali dulu kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-keluarga/)
+*   [Untuk Anda yang bingung mengajak anak ke ruang terbuka](https://hapanapro.com/harmonipanoramaproduktif/cerita-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

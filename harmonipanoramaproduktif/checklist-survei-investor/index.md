@@ -52,7 +52,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk pencari aset](../simulasi-harga-investor/)
-*   [Lihat panoramanya langsung sebelum memilih aset tanah dengan legalitas yang bisa dicek](../ajakan-survei-investor/)
-*   [Ingin menyimpan uang dalam bentuk aset nyata? Saatnya punya aset tanah dengan legalitas yang bisa dicek](../solusi-investor/)
-*   [Semua halaman](../)
+*   [Hitung dulu: simulasi kavling untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-investor/)
+*   [Lihat panoramanya langsung sebelum memilih aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-investor/)
+*   [Ingin menyimpan uang dalam bentuk aset nyata? Saatnya punya aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

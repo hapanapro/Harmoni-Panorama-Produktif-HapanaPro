@@ -48,7 +48,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pencari aset membeli kavling](../cek-fakta-investor/)
-*   [Membandingkan kavling? Ini poin penting bagi pencari aset](../perbandingan-investor/)
-*   [Checklist survei untuk pencari aset](../checklist-survei-investor/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pencari aset membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-investor/)
+*   [Membandingkan kavling? Ini poin penting bagi pencari aset](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-investor/)
+*   [Checklist survei untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

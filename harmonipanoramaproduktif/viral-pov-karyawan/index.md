@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk karyawan kota](../hard-selling-karyawan/)
-*   [Pelan-pelan saja, kenali dulu tempat jeda di akhir pekan](../soft-selling-karyawan/)
-*   [Untuk Anda yang penat dengan macet dan layar kerja](../cerita-karyawan/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-karyawan/)
+*   [Pelan-pelan saja, kenali dulu tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-karyawan/)
+*   [Untuk Anda yang penat dengan macet dan layar kerja](https://hapanapro.com/harmonipanoramaproduktif/cerita-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

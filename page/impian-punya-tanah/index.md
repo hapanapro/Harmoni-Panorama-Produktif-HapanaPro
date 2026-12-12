@@ -8,7 +8,7 @@ Di tengah rutinitas dan padatnya kota, menemukan lahan dengan panorama alam, uda
 
 Bayangkan memiliki kavling pribadi dengan panorama pegunungan berlayer dan suasana kebun durian di Bogor Timur.
 
-[Jadwalkan Survei Lokasi →](#jadwalkan) [Lihat Pilihan Kavling](#pilihan)
+[Jadwalkan Survei Lokasi →](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan) [Lihat Pilihan Kavling](https://hapanapro.com/page/impian-punya-tanah/#pilihan)
 
 Kavling mulai ±100 m² · Pilihan legalitas AJB & SHM · Kawasan ±350 MDPL
 
@@ -62,7 +62,7 @@ Value yang bisa Anda pertimbangkan
 
 Anda tidak perlu hanya membayangkan dari foto. Datang ke lokasi untuk melihat kondisi kawasan, posisi kavling, akses, kebun, dan dokumen yang tersedia sebelum menentukan pilihan.
 
-[Atur Kunjungan Anda →](#jadwalkan)
+[Atur Kunjungan Anda →](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 01
 
@@ -150,7 +150,7 @@ Rp890.000
 
 per m² · Cash Keras
 
-[Tanyakan Unit](#jadwalkan)
+[Tanyakan Unit](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 Tipe 02
 
@@ -160,7 +160,7 @@ Rp790.000
 
 per m² · Cash Keras
 
-[Tanyakan Unit](#jadwalkan)
+[Tanyakan Unit](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 Tipe 03
 
@@ -170,7 +170,7 @@ Rp690.000
 
 per m² · Cash Keras
 
-[Tanyakan Unit](#jadwalkan)
+[Tanyakan Unit](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 Tipe 04
 
@@ -180,7 +180,7 @@ Rp590.000
 
 per m² · Cash Keras
 
-[Tanyakan Unit](#jadwalkan)
+[Tanyakan Unit](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 Tipe 05
 
@@ -190,7 +190,7 @@ Rp490.000
 
 per m² · Cash Keras
 
-[Tanyakan Unit](#jadwalkan)
+[Tanyakan Unit](https://hapanapro.com/page/impian-punya-tanah/#jadwalkan)
 
 **Catatan harga:** Harga di atas merupakan harga per m² dengan skema Cash Keras berdasarkan informasi website saat halaman ini disusun. Harga, unit tersedia, luas, posisi kavling, legalitas, dan ketentuan transaksi wajib dikonfirmasi kepada developer sebelum pembayaran.
 

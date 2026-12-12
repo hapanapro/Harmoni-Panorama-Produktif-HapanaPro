@@ -66,7 +66,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Bingung mengajak anak ke ruang terbuka? Saatnya punya kebun keluarga milik sendiri](../solusi-keluarga/)
-*   [POV: akhir pekan Anda dimulai di kebun keluarga milik sendiri](../viral-pov-keluarga/)
-*   [Kavling mulai Rp49 juta untuk keluarga muda](../hard-selling-keluarga/)
-*   [Semua halaman](../)
+*   [Bingung mengajak anak ke ruang terbuka? Saatnya punya kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
+*   [POV: akhir pekan Anda dimulai di kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-keluarga/)
+*   [Kavling mulai Rp49 juta untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

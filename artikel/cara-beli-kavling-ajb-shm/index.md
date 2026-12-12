@@ -1,4 +1,4 @@
-![Cara Beli tanah dengan Aman: AJB, SHM, Booking, dan Refund](../../assets/img/artikel/cara-beli-tanah-ajb-shm.webp)
+![Cara Beli tanah dengan Aman: AJB, SHM, Booking, dan Refund](https://hapanapro.com/assets/img/artikel/cara-beli-tanah-ajb-shm.webp)
 
 Membeli tanah adalah keputusan besar. Wajar kalau Anda ingin tahu detailnya dulu. Berikut hal yang perlu dipahami.
 
@@ -13,7 +13,7 @@ tanah HAPANAPRO berstatus AJB dan SHM di Zona Kuning / PP3. SHM saat ini masih b
 *   Bayar booking fee Rp5.000.000, berlaku 7 hari.
 *   Selesaikan pembayaran, lalu proses AJB.
 
-![Suasana Cara Beli tanah dengan Aman: AJB, SHM, Booking, dan Refund](../../assets/img/artikel/cara-beli-tanah-ajb-shm-2.webp)
+![Suasana Cara Beli tanah dengan Aman: AJB, SHM, Booking, dan Refund](https://hapanapro.com/assets/img/artikel/cara-beli-tanah-ajb-shm-2.webp)
 
 ## Aturan refund
 

@@ -50,7 +50,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi pencari aset](../perbandingan-investor/)
-*   [Checklist survei untuk pencari aset](../checklist-survei-investor/)
-*   [Hitung dulu: simulasi kavling untuk pencari aset](../simulasi-harga-investor/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi pencari aset](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-investor/)
+*   [Checklist survei untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-investor/)
+*   [Hitung dulu: simulasi kavling untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-investor/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

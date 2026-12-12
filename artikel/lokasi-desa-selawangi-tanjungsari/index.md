@@ -1,4 +1,4 @@
-![Lokasi Kavling di Selawangi, Tanjungsari: Akses dan Wisata Sekitar](../../assets/img/artikel/lokasi-desa-selawangi-tanjungsari.webp)
+![Lokasi Kavling di Selawangi, Tanjungsari: Akses dan Wisata Sekitar](https://hapanapro.com/assets/img/artikel/lokasi-desa-selawangi-tanjungsari.webp)
 
 Sebelum membeli tanah, hal pertama yang wajar ditanyakan adalah: di mana tepatnya, dan seberapa mudah ke sana? HAPANAPRO berada di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor, Jawa Barat.
 
@@ -30,7 +30,7 @@ Curug Cipamingkis
 
 Artinya, satu kali kunjungan ke kebun bisa sekalian jadi acara jalan-jalan keluarga: pagi cek tanaman, siang makan di kafe, sore mampir ke curug.
 
-![Suasana Lokasi Kavling di Selawangi, Tanjungsari: Akses dan Wisata Sekitar](../../assets/img/artikel/lokasi-desa-selawangi-tanjungsari.webp)
+![Suasana Lokasi Kavling di Selawangi, Tanjungsari: Akses dan Wisata Sekitar](https://hapanapro.com/assets/img/artikel/lokasi-desa-selawangi-tanjungsari.webp)
 
 ## Kebutuhan sehari-hari
 

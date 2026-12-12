@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Kavling mulai Rp49 juta untuk pemilik second home](../hard-selling-second-home/)
-*   [Pelan-pelan saja, kenali dulu lahan untuk rencana second home](../soft-selling-second-home/)
-*   [Untuk Anda yang butuh suasana lain di luar rumah utama](../cerita-second-home/)
-*   [Semua halaman](../)
+*   [Kavling mulai Rp49 juta untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-second-home/)
+*   [Pelan-pelan saja, kenali dulu lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-second-home/)
+*   [Untuk Anda yang butuh suasana lain di luar rumah utama](https://hapanapro.com/harmonipanoramaproduktif/cerita-second-home/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

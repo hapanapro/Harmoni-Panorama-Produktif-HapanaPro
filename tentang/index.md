@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Tentang
+[Beranda](https://hapanapro.com/) / Tentang
 
 Mengenal proyek
 
@@ -18,7 +16,7 @@ Anda tidak hanya memiliki sebidang tanah, tetapi juga lingkungan yang dapat dini
 
 Terbuka untuk keluarga, investor, pemilik second home, dan kebutuhan lain sesuai rencana masing-masing pemilik.
 
-![Pemandangan gunung dari kawasan Harmoni Panorama Produktif](../assets/img/view-gunung.webp)
+![Pemandangan gunung dari kawasan Harmoni Panorama Produktif](https://hapanapro.com/assets/img/view-gunung.webp)
 
 ## Legalitas & Tata Ruang
 

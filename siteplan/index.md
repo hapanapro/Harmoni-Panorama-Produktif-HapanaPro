@@ -1,6 +1,6 @@
-![Harmoni Panorama Produktif](../assets/img/hero-panorama.webp)
+![Harmoni Panorama Produktif](https://hapanapro.com/assets/img/hero-panorama.webp)
 
-[Beranda](../) / Siteplan
+[Beranda](https://hapanapro.com/) / Siteplan
 
 Pilih posisi terbaik
 
@@ -8,7 +8,7 @@ Pilih posisi terbaik
 
 Kawasan ±9 hektare dengan ±500 unit kavling dalam lima blok bernama batu permata.
 
-![Siteplan resmi Harmoni Panorama Produktif dengan lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis](../assets/img/siteplan-hapana.webp)
+![Siteplan resmi Harmoni Panorama Produktif dengan lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis](https://hapanapro.com/assets/img/siteplan-hapana.webp)
 
 Ilustrasi siteplan. Posisi detail kavling dapat dilihat pada siteplan resmi saat survei lokasi.
 
@@ -80,4 +80,4 @@ Refund
 
 Apabila terjadi refund, dikenakan biaya administrasi Rp500.000. Ketentuan disampaikan utuh sebelum booking dilakukan.
 
-[Jadwalkan Survei](../hubungi-kami/)
+[Jadwalkan Survei](https://hapanapro.com/hubungi-kami/)

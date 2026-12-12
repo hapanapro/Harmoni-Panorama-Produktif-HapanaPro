@@ -48,7 +48,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](../cek-fakta-hobi-berkebun/)
-*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](../perbandingan-hobi-berkebun/)
-*   [Checklist survei untuk pencinta kebun](../checklist-survei-hobi-berkebun/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum pencinta kebun membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-hobi-berkebun/)
+*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-hobi-berkebun/)
+*   [Checklist survei untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-hobi-berkebun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

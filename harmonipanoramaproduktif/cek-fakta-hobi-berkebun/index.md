@@ -50,7 +50,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](../perbandingan-hobi-berkebun/)
-*   [Checklist survei untuk pencinta kebun](../checklist-survei-hobi-berkebun/)
-*   [Hitung dulu: simulasi kavling untuk pencinta kebun](../simulasi-harga-hobi-berkebun/)
-*   [Semua halaman](../)
+*   [Membandingkan kavling? Ini poin penting bagi pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-hobi-berkebun/)
+*   [Checklist survei untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-hobi-berkebun/)
+*   [Hitung dulu: simulasi kavling untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-hobi-berkebun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

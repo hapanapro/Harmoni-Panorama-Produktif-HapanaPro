@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di kebun tenang untuk hari tua](../viral-pov-persiapan-pensiun/)
-*   [Kavling mulai Rp49 juta untuk calon pensiunan](../hard-selling-persiapan-pensiun/)
-*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](../soft-selling-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [POV: akhir pekan Anda dimulai di kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-persiapan-pensiun/)
+*   [Kavling mulai Rp49 juta untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-persiapan-pensiun/)
+*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

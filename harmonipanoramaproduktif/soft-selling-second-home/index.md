@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Untuk Anda yang butuh suasana lain di luar rumah utama](../cerita-second-home/)
-*   [Cek fakta dulu sebelum pemilik second home membeli kavling](../cek-fakta-second-home/)
-*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](../perbandingan-second-home/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang butuh suasana lain di luar rumah utama](https://hapanapro.com/harmonipanoramaproduktif/cerita-second-home/)
+*   [Cek fakta dulu sebelum pemilik second home membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-second-home/)
+*   [Membandingkan kavling? Ini poin penting bagi pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-second-home/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

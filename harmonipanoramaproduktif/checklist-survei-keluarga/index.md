@@ -52,7 +52,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk keluarga muda](../simulasi-harga-keluarga/)
-*   [Lihat panoramanya langsung sebelum memilih kebun keluarga milik sendiri](../ajakan-survei-keluarga/)
-*   [Bingung mengajak anak ke ruang terbuka? Saatnya punya kebun keluarga milik sendiri](../solusi-keluarga/)
-*   [Semua halaman](../)
+*   [Hitung dulu: simulasi kavling untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-keluarga/)
+*   [Lihat panoramanya langsung sebelum memilih kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-keluarga/)
+*   [Bingung mengajak anak ke ruang terbuka? Saatnya punya kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

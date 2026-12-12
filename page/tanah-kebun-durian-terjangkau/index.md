@@ -1,4 +1,4 @@
-![Panorama alam dan kawasan Harmoni Panorama Produktif](../../assets/img/hero-1.webp)
+![Panorama alam dan kawasan Harmoni Panorama Produktif](https://hapanapro.com/assets/img/hero-1.webp)
 
 Harmoni Panorama Produktif · Bogor Timur
 
@@ -6,7 +6,7 @@ Harmoni Panorama Produktif · Bogor Timur
 
 Saatnya mengenal pilihan kavling di kawasan dengan panorama pegunungan berlayer, dalam konsep ruang terbuka dan kebun durian.
 
-[Tanya Pilihan Kavling ↗](https://wa.me/6285211300632?text=Halo%20HAPANA%2C%20saya%20tertarik%20dengan%20informasi%20kavling%20dan%20ingin%20konsultasi%20serta%20menjadwalkan%20survei%20lokasi.) [Lihat informasi kawasan](#pilihan)
+[Tanya Pilihan Kavling ↗](https://wa.me/6285211300632?text=Halo%20HAPANA%2C%20saya%20tertarik%20dengan%20informasi%20kavling%20dan%20ingin%20konsultasi%20serta%20menjadwalkan%20survei%20lokasi.) [Lihat informasi kawasan](https://hapanapro.com/page/tanah-kebun-durian-terjangkau/#pilihan)
 
 Harmoni Panorama Produktif
 

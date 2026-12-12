@@ -114,7 +114,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk pembeli cicilan 1 sampai 4 tahun](../simulasi-harga-cicilan-bfi/)
-*   [Lihat panoramanya langsung sebelum memilih kavling dengan angsuran tetap](../ajakan-survei-cicilan-bfi/)
-*   [Ingin punya tanah tapi dananya belum penuh? Saatnya punya kavling dengan angsuran tetap](../solusi-cicilan-bfi/)
-*   [Semua halaman](../)
+*   [Hitung dulu: simulasi kavling untuk pembeli cicilan 1 sampai 4 tahun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-cicilan-bfi/)
+*   [Lihat panoramanya langsung sebelum memilih kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-cicilan-bfi/)
+*   [Ingin punya tanah tapi dananya belum penuh? Saatnya punya kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

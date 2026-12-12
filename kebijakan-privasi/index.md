@@ -1,6 +1,4 @@
-![](../assets/img/hero-panorama.webp)
-
-[Beranda](../) / Kebijakan Privasi
+[Beranda](https://hapanapro.com/) / Kebijakan Privasi
 
 Data Anda, tanggung jawab kami
 
@@ -49,4 +47,4 @@ Kebijakan ini dapat diperbarui sewaktu-waktu. Versi terbaru selalu tersedia di h
 
 PT Harmoni Group Indonesia, email hapanapro@gmail.com, WhatsApp/telepon 0821-1999-881.
 
-Ada pertanyaan tentang halaman ini? Hubungi kami melalui halaman [Kontak](../kontak/).
+Ada pertanyaan tentang halaman ini? Hubungi kami melalui halaman [Kontak](https://hapanapro.com/kontak/).

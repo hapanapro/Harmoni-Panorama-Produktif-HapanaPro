@@ -52,7 +52,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk karyawan kota](../simulasi-harga-karyawan/)
-*   [Lihat panoramanya langsung sebelum memilih tempat jeda di akhir pekan](../ajakan-survei-karyawan/)
-*   [Penat dengan macet dan layar kerja? Saatnya punya tempat jeda di akhir pekan](../solusi-karyawan/)
-*   [Semua halaman](../)
+*   [Hitung dulu: simulasi kavling untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-karyawan/)
+*   [Lihat panoramanya langsung sebelum memilih tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-karyawan/)
+*   [Penat dengan macet dan layar kerja? Saatnya punya tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

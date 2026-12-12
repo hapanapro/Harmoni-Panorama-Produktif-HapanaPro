@@ -48,7 +48,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](../cek-fakta-persiapan-pensiun/)
-*   [Membandingkan kavling? Ini poin penting bagi calon pensiunan](../perbandingan-persiapan-pensiun/)
-*   [Checklist survei untuk calon pensiunan](../checklist-survei-persiapan-pensiun/)
-*   [Semua halaman](../)
+*   [Cek fakta dulu sebelum calon pensiunan membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-persiapan-pensiun/)
+*   [Membandingkan kavling? Ini poin penting bagi calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-persiapan-pensiun/)
+*   [Checklist survei untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-persiapan-pensiun/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

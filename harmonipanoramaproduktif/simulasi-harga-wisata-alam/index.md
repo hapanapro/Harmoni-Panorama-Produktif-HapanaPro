@@ -188,7 +188,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih sudut pemandangan milik sendiri](../ajakan-survei-wisata-alam/)
-*   [Selalu harus antre dan menyewa untuk menikmati pemandangan? Saatnya punya sudut pemandangan milik sendiri](../solusi-wisata-alam/)
-*   [POV: akhir pekan Anda dimulai di sudut pemandangan milik sendiri](../viral-pov-wisata-alam/)
-*   [Semua halaman](../)
+*   [Lihat panoramanya langsung sebelum memilih sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-wisata-alam/)
+*   [Selalu harus antre dan menyewa untuk menikmati pemandangan? Saatnya punya sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
+*   [POV: akhir pekan Anda dimulai di sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-wisata-alam/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

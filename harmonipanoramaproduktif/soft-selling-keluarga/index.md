@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Untuk Anda yang bingung mengajak anak ke ruang terbuka](../cerita-keluarga/)
-*   [Cek fakta dulu sebelum keluarga muda membeli kavling](../cek-fakta-keluarga/)
-*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](../perbandingan-keluarga/)
-*   [Semua halaman](../)
+*   [Untuk Anda yang bingung mengajak anak ke ruang terbuka](https://hapanapro.com/harmonipanoramaproduktif/cerita-keluarga/)
+*   [Cek fakta dulu sebelum keluarga muda membeli kavling](https://hapanapro.com/harmonipanoramaproduktif/cek-fakta-keluarga/)
+*   [Membandingkan kavling? Ini poin penting bagi keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/perbandingan-keluarga/)
+*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

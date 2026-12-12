@@ -1,4 +1,4 @@
-![Panorama pegunungan berlayer di kawasan Harmoni Panorama Produktif, Bogor Timur](./assets/img/hero-panorama.webp)
+![Panorama pegunungan berlayer di kawasan Harmoni Panorama Produktif, Bogor Timur](https://hapanapro.com/assets/img/hero-panorama.webp)
 
 Project ke-15 PT Harmoni Group Indonesia
 
@@ -6,13 +6,13 @@ Project ke-15 PT Harmoni Group Indonesia
 
 Panorama untuk dinikmati, kebun produktif untuk dimiliki. Kavling mulai ±100 m² dengan status AJB dan SHM di kawasan sejuk ±350 MDPL, Bogor Timur.
 
-[Lihat Siteplan](./siteplan/) [Jadwalkan Survei](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20menjadwalkan%20survei%20ke%20Harmoni%20Panorama%20Produktif.)
+[Lihat Siteplan](https://hapanapro.com/siteplan/) [Jadwalkan Survei](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20menjadwalkan%20survei%20ke%20Harmoni%20Panorama%20Produktif.)
 
-![kebun durian harmoni panorama produktif](./assets/img/kebun-durian.webp)Kebun Durian
+![kebun durian harmoni panorama produktif](https://hapanapro.com/assets/img/kebun-durian.webp)Kebun Durian
 
-![Masterpiece Alam Harmoni Panorama Produktif](./assets/img/view-gunung.webp)Masterpiece Alam
+![Masterpiece Alam Harmoni Panorama Produktif](https://hapanapro.com/assets/img/view-gunung.webp)Masterpiece Alam
 
-![legalitas clear & clear harmoni panorama produktif](./assets/img/legal.webp)Legalitas Clear & Clear
+![legalitas clear & clear harmoni panorama produktif](https://hapanapro.com/assets/img/legal.webp)Legalitas Clear & Clear
 
 ±9 Ha
 
@@ -30,26 +30,19 @@ Luas kavling minimal
 
 Udara sejuk, ±90 menit dari Jakarta
 
-#### BOOKING  
-unit
+#### BOOKING unit
 
-#### DP  
-unit
+#### DP unit
 
-#### LUNAS  
-unit
+#### LUNAS unit
 
-#### TOTAL  
-unit
+#### TOTAL unit
 
-#### AVAILABLE  
-unit
+#### AVAILABLE unit
 
-#### TOTAL  
-m²
+#### TOTAL m²
 
-#### AVAILABLE  
-m²
+#### AVAILABLE m²
 
 Pilihan Tipe
 
@@ -57,9 +50,9 @@ Pilihan Tipe
 
 Pilih Tipe sesuai kebutuhan, posisi kavling, dan preferensi Anda. Harga per m² berdasarkan skema Cash Keras.
 
-[Semua Tipe](./siteplan/)
+[Semua Tipe](https://hapanapro.com/siteplan/)
 
-[![Tipe Diamond (Tipe 1) Harmoni Panorama Produktif](./assets/img/type/diamond.webp)
+[![Tipe Diamond (Tipe 1) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/diamond.webp)
 
 Tipe 1
 
@@ -69,7 +62,7 @@ Rp890.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](./siteplan/)[![Tipe Ruby (Tipe 2) Harmoni Panorama Produktif](./assets/img/type/ruby.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Ruby (Tipe 2) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/ruby.webp)
 
 Tipe 2
 
@@ -79,7 +72,7 @@ Rp790.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](./siteplan/)[![Tipe Zamrud (Tipe 3) Harmoni Panorama Produktif](./assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Zamrud (Tipe 3) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
 
 Tipe 3
 
@@ -89,7 +82,7 @@ Rp690.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](./siteplan/)[![Tipe Sapphire (Tipe 4) Harmoni Panorama Produktif](./assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Sapphire (Tipe 4) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
 
 Tipe 4
 
@@ -99,7 +92,7 @@ Rp590.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](./siteplan/)[![Tipe Ametis (Tipe 5) Harmoni Panorama Produktif](./assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Ametis (Tipe 5) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
 
 Tipe 5
 
@@ -109,11 +102,11 @@ Rp490.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](./siteplan/)
+](https://hapanapro.com/siteplan/)
 
 Harga dapat berubah sewaktu-waktu. Ketersediaan unit dan ketentuan mengikuti price list resmi terbaru dari Developer.
 
-![Kebun durian siap panen di Harmoni Panorama Produktif](./assets/img/kebun-durian-panen.webp)
+![Kebun durian siap panen di Harmoni Panorama Produktif](https://hapanapro.com/assets/img/kebun-durian-panen.webp)
 
 Kebun. Property. Investasi.
 
@@ -136,8 +129,6 @@ Seluruh kavling menikmati panorama pegunungan berlayer.
 ### One Gate System
 
 Kawasan dengan security PSO, jalan cor, dan drainase hebel.
-
-![](./assets/img/survei-bg.webp)
 
 Lihat langsung
 
@@ -163,7 +154,7 @@ Tujuan kepemilikan Keluarga Investasi Second home Kebun pribadi Lainnya
 
 Pesan (opsional)
 
- ![whatsapp-icon](assets/img/whatsapp-icon.svg) Kirim via WhatsApp
+ ![whatsapp-icon](https://hapanapro.com/assets/img/whatsapp-icon.svg) Kirim via WhatsApp
 
 Data tidak disimpan di situs ini. Tombol di atas membuka WhatsApp dengan pesan yang sudah terisi, lalu Anda tinggal menekan kirim.
 
@@ -196,4 +187,4 @@ Di sekitar kawasan terdapat sekolah, masjid, puskesmas, dan minimarket, serta se
 
 Tim kami siap membantu melalui WhatsApp 0821-1999-881.
 
-[Baca FAQ](./faq/) [Chat WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Harmoni%20Panorama%20Produktif.)
+[Baca FAQ](https://hapanapro.com/faq/) [Chat WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Harmoni%20Panorama%20Produktif.)
