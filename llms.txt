@@ -1,18 +1,15 @@
-# HAPANAPRO
+# HAPANAPRO (Harmoni Panorama Produktif)
 
-> Harmoni Panorama Produktif (HAPANAPRO): kavling kebun durian. Situs ini berisi informasi proyek, price list, dan artikel edukasi.
+> Project ke-15 PT Harmoni Group Indonesia: kavling tanah berstatus AJB dan SHM di Bogor Timur dengan konsep Kebun + Property + Investasi. Tagline: "Panorama untuk Dinikmati, Kebun Produktif untuk Dimiliki."
+
+Fakta ringkas: kawasan ±9 hektare, ±500 unit kavling (mulai ±100 m²), ketinggian ±350 mdpl, ±90 menit dari Jakarta. Lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis. Harga dan ketersediaan dapat berubah; gunakan price list resmi terbaru. Developer tidak menjanjikan hasil panen, pendapatan, maupun keuntungan tertentu.
 
 ## Halaman utama
-- [Beranda](https://hapanapro.com/): ringkasan proyek
-- [Tentang Kami](https://hapanapro.com/tentang/): profil perusahaan
-- [Kontak](https://hapanapro.com/kontak/): WhatsApp dan alamat
-- [Syarat & Ketentuan](https://hapanapro.com/syarat-ketentuan/)
-
-## Artikel
-- [Daftar Artikel](https://hapanapro.com/artikel/): panduan dan edukasi seputar kebun durian
-
-## Info Terkini
-- [Daftar Info Terkini](https://hapanapro.com/info-terkini/):
+- [Beranda](https://hapanapro.com/index.md): ringkasan proyek, blok, harga, FAQ
+- [Tentang Kami](https://hapanapro.com/tentang/index.md): profil proyek dan pengembang
+- [Kontak](https://hapanapro.com/kontak/index.md): kontak dan lokasi
+- [Syarat & Ketentuan](https://hapanapro.com/syarat-ketentuan/index.md): booking, refund, harga, legalitas
+- [Kebijakan Privasi](https://hapanapro.com/kebijakan-privasi/index.md): pengelolaan data pribadi
 
 ## Optional
 - [Sitemap](https://hapanapro.com/sitemap.xml)

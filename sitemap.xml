@@ -442,11 +442,15 @@
   </url>
   <url>
     <loc>https://hapanapro.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://hapanapro.com/info-terkini/</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://hapanapro.com/kebijakan-privasi/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://hapanapro.com/klasemen-agensi/</loc>
@@ -455,6 +459,10 @@
   <url>
     <loc>https://hapanapro.com/klasemen-agensi-unit/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://hapanapro.com/kontak/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://hapanapro.com/lokasi/</loc>
@@ -475,6 +483,10 @@
   <url>
     <loc>https://hapanapro.com/siteplan/</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://hapanapro.com/syarat-ketentuan/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://hapanapro.com/tag/bogor-timur/</loc>
@@ -558,6 +570,6 @@
   </url>
   <url>
     <loc>https://hapanapro.com/tentang/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

@@ -40,31 +40,156 @@
     />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "RealEstateAgent",
-        "name": "Harmoni Panorama Produktif",
-        "alternateName": "Harmoni Panorama Produktif - Project ke-15",
-        "url": "https://hapanapro.com/",
-        "logo": "https://hapanapro.com/assets/img/logo.svg",
-        "image": "https://hapanapro.com/assets/img/og-image.webp",
-        "description": "Tanah Kebun Durian dengan Masterpiece Alam. Kavling tanah dengan status AJB dan SHM di Bogor Timur.",
-        "telephone": "+628211999881",
-        "email": "hapanapro@gmail.com",
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "PT Harmoni Group Indonesia"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari",
-          "addressLocality": "Kabupaten Bogor",
-          "addressRegion": "Jawa Barat",
-          "postalCode": "16840",
-          "addressCountry": "ID"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://hapanapro.com/#organization",
+      "name": "PT Harmoni Group Indonesia",
+      "alternateName": ["HAPANAPRO", "Harmoni Panorama Produktif"],
+      "url": "https://hapanapro.com/",
+      "logo": "https://hapanapro.com/assets/img/GANTI-logo.webp",
+      "description": "Pengembang kavling kebun dan properti. Project ke-15: Harmoni Panorama Produktif di Bogor Timur.",
+      "email": "GANTI",
+      "telephone": "GANTI +628211999881",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "GANTI alamat kantor pusat",
+        "addressLocality": "GANTI",
+        "addressRegion": "GANTI",
+        "addressCountry": "ID"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "GANTI +628211999881",
+        "availableLanguage": ["id"]
+      },
+      "sameAs": [
+        "https://www.instagram.com/harmonipanoramaproduktif/",
+        "https://www.facebook.com/harmonipanoramaproduktif",
+        "https://www.tiktok.com/@harmonipanoramaproduktif",
+        "https://www.youtube.com/@harmonipanoramaproduktif"
+      ]
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://hapanapro.com/#agent",
+      "name": "HAPANAPRO",
+      "url": "https://hapanapro.com/",
+      "parentOrganization": { "@id": "https://hapanapro.com/#organization" },
+      "telephone": "GANTI +628211999881",
+      "areaServed": "Jawa Barat, Indonesia"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hapanapro.com/#website",
+      "url": "https://hapanapro.com/",
+      "name": "HAPANAPRO",
+      "inLanguage": "id-ID",
+      "publisher": { "@id": "https://hapanapro.com/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hapanapro.com/#webpage",
+      "url": "https://hapanapro.com/",
+      "name": "HAPANAPRO | Harmoni Panorama Produktif, Kavling Kebun Durian Bogor Timur",
+      "isPartOf": { "@id": "https://hapanapro.com/#website" },
+      "about": { "@id": "https://hapanapro.com/#project" },
+      "inLanguage": "id-ID"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://hapanapro.com/#project",
+      "name": "Harmoni Panorama Produktif",
+      "description": "Kawasan ±9 hektare dengan ±500 kavling di ketinggian ±350 mdpl, panorama pegunungan, Zona Kuning / PP3.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kampung Karang Mulya, Desa Selawangi",
+        "addressLocality": "Kecamatan Tanjungsari, Kabupaten Bogor",
+        "addressRegion": "Jawa Barat",
+        "postalCode": "16840",
+        "addressCountry": "ID"
+      },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Kolam renang", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Playground", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Taman", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Mushola", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "One Gate System dan Security PSO", "value": true }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://hapanapro.com/#kavling",
+      "name": "Kavling Harmoni Panorama Produktif (AJB dan SHM)",
+      "description": "Kavling tanah mulai ±100 m2 di lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis. Harga per m2 untuk skema Cash Keras; dapat berubah sewaktu-waktu.",
+      "brand": { "@type": "Brand", "name": "HAPANAPRO" },
+      "category": "Kavling tanah",
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "IDR",
+        "lowPrice": "490000",
+        "highPrice": "890000",
+        "offerCount": "5",
+        "url": "https://hapanapro.com/"
       }
-    </script>
+    },
+    {
+      "@type": "Service",
+      "@id": "https://hapanapro.com/#service",
+      "name": "Penjualan Kavling Kebun",
+      "serviceType": "Penjualan kavling tanah",
+      "provider": { "@id": "https://hapanapro.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "Indonesia" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa status tanah Harmoni Panorama Produktif?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Status tanah adalah AJB dan SHM (Sertifikat Hak Milik)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Di mana lokasi Harmoni Panorama Produktif?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat 16840. Waktu tempuh dari Jakarta sekitar 90 menit, tergantung lalu lintas." }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa booking fee dan masa berlakunya?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Booking fee sebesar Rp5.000.000 dengan masa booking selama 7 hari." }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana ketentuan refund dan pembatalan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Apabila terjadi refund, dikenakan biaya administrasi Rp500.000 dan pengembalian dana diproses dalam 14 hari kerja." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hasil kebun atau keuntungan dijamin?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Tidak. Hasil kebun bergantung pada jenis tanaman, perawatan, cuaca, dan kondisi pasar. Developer dan Agency tidak menjanjikan hasil panen, pendapatan, keuntungan, maupun balik modal tertentu." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah harga bisa berubah?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ya, harga dapat berubah sewaktu-waktu. Harga, ketersediaan unit, program, dan ketentuan pembelian mengikuti informasi resmi terbaru dari Developer." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://hapanapro.com/" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="/index.md">
+
   </head>
   <body class="bg-cream font-serif text-deepteal-900 antialiased">
     <a
@@ -109,6 +234,8 @@
           <a href="./tentang/" class="nav-link">Tentang</a>
           <a href="./faq/" class="nav-link">FAQ</a>
           <a href="./hubungi-kami/" class="nav-link">Hubungi Kami</a>
+           <a href="/syarat-ketentuan/">Syarat &amp; Ketentuan (Terms)</a>
+    <a href="/kebijakan-privasi/">Kebijakan Privasi (Privacy)</a>
         </nav>
         <div class="flex items-center gap-2">
           <a
