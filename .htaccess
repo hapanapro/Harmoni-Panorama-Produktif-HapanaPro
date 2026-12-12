@@ -1,5 +1,5 @@
 # ===== Agent-ready =====
-Header always set X-Agent-Test "htaccess-aktif"
+
 
 <IfModule mod_mime.c>
   AddType text/markdown .md
@@ -12,7 +12,7 @@ Header always set X-Agent-Test "htaccess-aktif"
   </FilesMatch>
 
   <FilesMatch "\.html$">
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"'
     Header append Vary Accept
   </FilesMatch>
 </IfModule>
