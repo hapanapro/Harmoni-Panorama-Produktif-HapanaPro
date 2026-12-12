@@ -1,0 +1,18 @@
+# HAPANAPRO
+
+> Harmoni Panorama Produktif (HAPANAPRO): kavling kebun durian. Situs ini berisi informasi proyek, price list, dan artikel edukasi.
+
+## Halaman utama
+- [Beranda](https://hapanapro.com/): ringkasan proyek
+- [Tentang Kami](https://hapanapro.com/tentang/): profil perusahaan
+- [Kontak](https://hapanapro.com/kontak/): WhatsApp dan alamat
+- [Syarat & Ketentuan](https://hapanapro.com/syarat-ketentuan/)
+
+## Artikel
+- [Daftar Artikel](https://hapanapro.com/artikel/): panduan dan edukasi seputar kebun durian
+
+## Info Terkini
+- [Daftar Info Terkini](https://hapanapro.com/info-terkini/):
+
+## Optional
+- [Sitemap](https://hapanapro.com/sitemap.xml)

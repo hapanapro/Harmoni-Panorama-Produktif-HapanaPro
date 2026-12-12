@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "hapanapro",
+  "title": "HAPANAPRO",
+  "version": "1.0.0",
+  "description": "Informasi proyek kebun durian HAPANAPRO: artikel, price list, dan kontak.",
+  "websiteUrl": "https://hapanapro.com",
+  "endpoint": "https://hapanapro.com/mcp",
+  "transport": { "type": "streamable-http", "url": "https://hapanapro.com/mcp" },
+  "capabilities": { "tools": { "listChanged": false }, "resources": { "subscribe": false } }
+}
