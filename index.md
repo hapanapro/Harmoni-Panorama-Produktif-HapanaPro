@@ -44,6 +44,10 @@ Udara sejuk, ±90 menit dari Jakarta
 
 #### AVAILABLE m²
 
+## Story Harmoni Panorama Produktif
+
+## Update Terkini
+
 Pilihan Tipe
 
 ## Lima Tipe Bernama Batu Permata
