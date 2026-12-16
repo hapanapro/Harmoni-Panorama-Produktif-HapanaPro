@@ -164,6 +164,8 @@ Data tidak disimpan di situs ini. Tombol di atas membuka WhatsApp dengan pesan y
 
 Mohon isi nama dan nomor WhatsApp dengan benar.
 
+## Testimoni Customer
+
 Lingkungan sekitar
 
 ## Dekat Destinasi dan Fasilitas Harian
@@ -192,3 +194,75 @@ Di sekitar kawasan terdapat sekolah, masjid, puskesmas, dan minimarket, serta se
 Tim kami siap membantu melalui WhatsApp 0821-1999-881.
 
 [Baca FAQ](https://hapanapro.com/faq/) [Chat WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Harmoni%20Panorama%20Produktif.)
+
+PT Harmoni Grup Indonesia
+
+## Track Record Project
+
+Daftar project Harmoni Grup Indonesia. Tonton videonya, lalu pilih project untuk melihat detailnya.
+
+*   ![Harmoni Alam 1](https://hapanapro.com/assets/img/tumbnail-project/h1.jpg)
+    
+    ### Harmoni Alam 1
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Alam-1/)
+    
+*   ![Harmoni Alam 2](https://hapanapro.com/assets/img/tumbnail-project/h2.jpg)
+    
+    ### Harmoni Alam 2
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Alam-2/)
+    
+*   ![Harmoni Alam 3](https://hapanapro.com/assets/img/tumbnail-project/h3.jpg)
+    
+    ### Harmoni Alam 3
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Alam-3/)
+    
+*   ![Harmoni Alam 4](https://hapanapro.com/assets/img/tumbnail-project/h4.jpg)
+    
+    ### Harmoni Alam 4
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Alam-4/)
+    
+*   ![Harmoni Farm Ville](https://hapanapro.com/assets/img/tumbnail-project/hfv.jpg)
+    
+    ### Harmoni Farm Ville
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Farm-Ville/)
+    
+*   ![Harmoni Farm Ville Special Edition](https://hapanapro.com/assets/img/tumbnail-project/hfvse.jpg)
+    
+    ### Harmoni Farm Ville Special Edition
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Farm-Ville-Special-Edition/)
+    
+*   ![Harmoni Wooden Ville](https://hapanapro.com/assets/img/tumbnail-project/hwv.jpg)
+    
+    ### Harmoni Wooden Ville
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Wooden-Ville/)
+    
+*   ![Harmoni Nature Park](https://hapanapro.com/assets/img/tumbnail-project/hnp.jpg)
+    
+    ### Harmoni Nature Park
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Nature-Park/)
+    
+*   ![Harmoni Farm House](https://hapanapro.com/assets/img/tumbnail-project/hfh.jpg)
+    
+    ### Harmoni Farm House
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Farm-House/)
+    
+*   ![The Pangrango Hills](https://hapanapro.com/assets/img/tumbnail-project/tph.jpg)
+    
+    ### The Pangrango Hills
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/The-Pangrango-Hills/)
+    
+*   ![Harmoni Horizon Valley](https://hapanapro.com/assets/img/tumbnail-project/hhv.jpg)
+    
+    ### Harmoni Horizon Valley
+    
+    [Selengkapnya](https://harmonigrupindonesia.co.id/project/Harmoni-Horizon-Valley/)
