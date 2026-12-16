@@ -1,7 +1,10 @@
-(function () {
-  if (!("modelContext" in navigator) || typeof navigator.modelContext.registerTool !== "function") return;
 
-  const text = (t) => ({ content: [{ type: "text", text: t }] });
+(function () {
+  "use strict";
+
+  // Prevent duplicate registration.
+  if (window.__HAPANAPRO_WEBMCP_INITIALIZED__) return;
+  window.__HAPANAPRO_WEBMCP_INITIALIZED__ = true;
 
   const OVERVIEW =
     "HAPANAPRO (Harmoni Panorama Produktif) adalah Project ke-15 PT Harmoni Group Indonesia di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat 16840. " +
@@ -19,57 +22,234 @@
     "Langkah membeli: survei lokasi, booking fee, tentukan skema pembayaran, penandatanganan berkas pra jual beli, akta jual beli dan SHM, serah terima unit.";
 
   const CONTACT =
-    "HAPANAPRO - PT Harmoni Group Indonesia. WhatsApp/telepon: 0821-1999-881 (+628211999881). Email: hapanapro@gmail.com. Lokasi proyek: Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor 16840. Halaman kontak: https://hapanapro.com/kontak/";
+    "HAPANAPRO - PT Harmoni Group Indonesia. WhatsApp/telepon: 0821-1999-881 (+628211999881). Email: hapanapro@gmail.com. " +
+    "Lokasi proyek: Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor 16840. " +
+    "Halaman kontak: https://hapanapro.com/kontak/";
 
-  async function fetchMarkdown(path) {
-    const res = await fetch(path, { headers: { Accept: "text/markdown, text/plain" } });
-    if (!res.ok) throw new Error("Gagal memuat " + path);
-    return res.text();
-  }
+  const ALLOWED_PAGES = [
+    "/",
+    "/tentang/",
+    "/kontak/",
+    "/hubungi-kami/",
+    "/syarat-ketentuan/",
+    "/kebijakan-privasi/"
+  ];
 
   const tools = [
     {
       name: "get_site_overview",
-      description: "Ringkasan proyek HAPANAPRO: lokasi, konsep, luas, legalitas, dan pilihan blok kavling.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async () => text(OVERVIEW),
-    },
-    {
-      name: "get_price_list",
-      description: "Harga per m2 tiap blok (Skema Cash Keras) dan skema pembayaran HAPANAPRO.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async () => text(PRICES),
-    },
-    {
-      name: "get_booking_terms",
-      description: "Ketentuan booking, refund, dan langkah membeli kavling HAPANAPRO.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async () => text(BOOKING),
-    },
-    {
-      name: "get_contact_info",
-      description: "Informasi kontak resmi HAPANAPRO.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async () => text(CONTACT),
-    },
-    {
-      name: "get_page_markdown",
-      description: "Isi satu halaman HAPANAPRO dalam Markdown. Path contoh: /, /tentang/, /kontak/, /syarat-ketentuan/, /kebijakan-privasi/.",
+      description:
+        "Mendapatkan ringkasan informasi resmi proyek HAPANAPRO, termasuk developer, lokasi, konsep, luas kawasan, legalitas, dan pilihan blok kavling.",
+
       inputSchema: {
         type: "object",
-        properties: { path: { type: "string", description: "Path berawalan dan berakhiran garis miring, contoh /tentang/" } },
-        required: ["path"],
+        properties: {},
+        additionalProperties: false
       },
-      execute: async ({ path }) => {
-        if (typeof path !== "string" || !/^\/[a-z0-9\-\/]*$/i.test(path) || path.includes("..")) return text("Path tidak valid.");
-        const clean = path.endsWith("/") ? path : path + "/";
-        return text(await fetchMarkdown(clean + "index.md"));
+
+      annotations: {
+        readOnlyHint: true
       },
+
+      execute: async () => OVERVIEW
     },
+
+    {
+      name: "get_price_list",
+      description:
+        "Mendapatkan daftar harga per meter persegi untuk lima blok kavling HAPANAPRO berdasarkan skema Cash Keras serta informasi skema pembayaran.",
+
+      inputSchema: {
+        type: "object",
+        properties: {},
+        additionalProperties: false
+      },
+
+      annotations: {
+        readOnlyHint: true
+      },
+
+      execute: async () => PRICES
+    },
+
+    {
+      name: "get_booking_terms",
+      description:
+        "Mendapatkan ketentuan booking fee, masa booking, biaya administrasi refund, estimasi pengembalian dana, dan tahapan pembelian kavling HAPANAPRO.",
+
+      inputSchema: {
+        type: "object",
+        properties: {},
+        additionalProperties: false
+      },
+
+      annotations: {
+        readOnlyHint: true
+      },
+
+      execute: async () => BOOKING
+    },
+
+    {
+      name: "get_contact_info",
+      description:
+        "Mendapatkan informasi kontak resmi PT Harmoni Group Indonesia dan Harmoni Panorama Produktif, termasuk WhatsApp, email, dan lokasi proyek.",
+
+      inputSchema: {
+        type: "object",
+        properties: {},
+        additionalProperties: false
+      },
+
+      annotations: {
+        readOnlyHint: true
+      },
+
+      execute: async () => CONTACT
+    },
+
+    {
+      name: "get_page_markdown",
+      description:
+        "Mengambil konten halaman publik HAPANAPRO dalam format Markdown. Mendukung homepage, tentang kami, kontak, syarat ketentuan, dan kebijakan privasi.",
+
+      inputSchema: {
+        type: "object",
+        properties: {
+          path: {
+            type: "string",
+            description:
+              "Path halaman yang diizinkan. Contoh: /, /tentang/, /kontak/, /syarat-ketentuan/, /kebijakan-privasi/."
+          }
+        },
+        required: ["path"],
+        additionalProperties: false
+      },
+
+      annotations: {
+        readOnlyHint: true
+      },
+
+      execute: async ({ path }, { signal } = {}) => {
+        try {
+          if (
+            typeof path !== "string" ||
+            !ALLOWED_PAGES.includes(path)
+          ) {
+            return "Error: Path tidak diizinkan. Gunakan path halaman publik yang tersedia.";
+          }
+
+          const markdownPath =
+            path === "/"
+              ? "/index.md"
+              : path + "index.md";
+
+          const response = await fetch(markdownPath, {
+            method: "GET",
+            headers: {
+              Accept: "text/markdown, text/plain"
+            },
+            credentials: "same-origin",
+            signal
+          });
+
+          if (!response.ok) {
+            return `Error: Halaman Markdown tidak ditemukan (${response.status}).`;
+          }
+
+          const contentType =
+            response.headers.get("content-type") || "";
+
+          if (
+            !contentType.includes("text/") &&
+            !contentType.includes("markdown")
+          ) {
+            return "Error: Format halaman bukan teks atau Markdown.";
+          }
+
+          const markdown = await response.text();
+
+          if (!markdown.trim()) {
+            return "Error: Konten Markdown halaman kosong.";
+          }
+
+          return markdown;
+
+        } catch (error) {
+          if (error.name === "AbortError") {
+            return "Pengambilan halaman dibatalkan.";
+          }
+
+          console.error("[HAPANAPRO WebMCP] Markdown error:", error);
+
+          return "Error: Gagal mengambil konten halaman Markdown.";
+        }
+      }
+    }
   ];
 
-  for (const tool of tools) {
-    try { navigator.modelContext.registerTool(tool); }
-    catch (e) { console.warn("WebMCP: gagal mendaftarkan " + tool.name, e); }
+  async function initializeWebMCP() {
+    const modelContext =
+      document.modelContext || navigator.modelContext;
+
+    if (
+      !modelContext ||
+      typeof modelContext.registerTool !== "function"
+    ) {
+      console.info(
+        "[HAPANAPRO WebMCP] Browser belum mendukung WebMCP."
+      );
+
+      return;
+    }
+
+    console.info("[HAPANAPRO WebMCP] Starting registration...");
+
+    const registration = Promise.all(
+      tools.map(async (tool) => {
+        try {
+          await modelContext.registerTool(tool);
+
+          console.info(
+            "[HAPANAPRO WebMCP] Registered:",
+            tool.name
+          );
+
+          return tool.name;
+
+        } catch (error) {
+          console.error(
+            "[HAPANAPRO WebMCP] Registration failed:",
+            tool.name,
+            error
+          );
+
+          return null;
+        }
+      })
+    );
+
+    // Chrome 160+ can notify agents to wait for registration.
+    if (typeof modelContext.waitForToolsUntil === "function") {
+      modelContext.waitForToolsUntil(registration);
+    }
+
+    const results = await registration;
+    const successful = results.filter(Boolean);
+
+    console.info(
+      `[HAPANAPRO WebMCP] ${successful.length}/${tools.length} tools registered.`
+    );
   }
+
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initializeWebMCP,
+      { once: true }
+    );
+  } else {
+    initializeWebMCP();
+  }
+
 })();
