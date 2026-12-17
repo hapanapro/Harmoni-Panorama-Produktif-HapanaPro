@@ -1,5 +1,16 @@
 [
   {
+    "slug": "test-hapana",
+    "kategori": "Konsep Produktif",
+    "judul": "Test Hapana",
+    "deskripsi": "Test deskripsi hapan",
+    "tanggal": "2026-12-17",
+    "gambar": "assets/img/test-hapana.webp",
+    "isi": [
+      "Ini adalah test"
+    ]
+  },
+  {
     "slug": "kebun-durian-siap-panen",
     "kategori": "Konsep Produktif",
     "judul": "Kebun Durian Siap Panen",
