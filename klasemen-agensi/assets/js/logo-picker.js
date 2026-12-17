@@ -6,6 +6,15 @@ const LOGOS = [
     "bhinneka",
     "jbr",
     "juaraR",
+    "gps",
+    "anugerah",
+    "ashofa",
+    "dimensi",
+    "brilian",
+    "jpp",
+    "right",
+    "wali",
+    "zyan"
 ];
 
 const input = document.getElementById("logo"); // sesuaikan dengan id input kamu
