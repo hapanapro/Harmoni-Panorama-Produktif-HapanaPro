@@ -35,7 +35,7 @@ preview.className = "pointer-events-none absolute right-3 top-1/2 h-10 w-10 -tra
 
 // Daftar logo
 const list = document.createElement("div");
-list.className = "absolute left-0 right-0 top-full z-50 mt-2 hidden max-h-72 grid-cols-3 gap-2 overflow-y-auto rounded-xl border border-gray-200 bg-white p-3 shadow-xl sm:grid-cols-4";
+list.className = "absolute left-0 right-0 top-full z-50 mt-2 hidden max-h-72 grid-cols-3 gap-2 overflow-y-auto rounded-xl border border-gray-200 bg-black p-3 shadow-xl sm:grid-cols-4";
 wrap.append(preview, list);
 
 function updatePreview() {
@@ -49,7 +49,7 @@ function render(keyword = "") {
     ...found.map((name) => {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "flex cursor-pointer flex-col items-center gap-1 rounded-lg border border-gray-200 p-2 text-gray-800 hover:bg-gray-100";
+      btn.className = "flex cursor-pointer flex-col items-center gap-1 rounded-lg border border-gray-200 p-2 text-white hover:bg-deepteal-600";
       if (input.value === urlOf(name)) btn.classList.add("ring-2", "ring-teal-600");
 
       const img = document.createElement("img");
