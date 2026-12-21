@@ -2,20 +2,25 @@ const BASE_URL = "https://hapanapro.com/klasemen-agensi/assets/logo-agent/";
 
 // Ganti dengan nama file logo kamu (tanpa "-icon.webp")
 const LOGOS = [
-    "berkahR",
-    "bhinneka",
-    "isnine",
-    "jbr",
-    "juaraR",
-    "gps",
-    "anugerah",
-    "ashofa",
-    "dimensi",
-    "brilian",
-    "jpp",
-    "right",
-    "wali",
-    "zyan"
+    "airpro",
+"anugerah",
+"ashofa",
+"berkahR",
+"bhinneka",
+"brilian",
+"dimensi",
+"gps",
+"isnine",
+"jbr",
+"jpp",
+"juaraR",
+"mpi",
+"right",
+"samudra",
+"shafa",
+"tanahkita",
+"wali",
+"zyan"
 ];
 
 const input = document.getElementById("logo"); // sesuaikan dengan id input kamu
