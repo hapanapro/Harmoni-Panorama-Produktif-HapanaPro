@@ -4,6 +4,7 @@ const BASE_URL = "https://hapanapro.com/klasemen-agensi/assets/logo-agent/";
 const LOGOS = [
     "berkahR",
     "bhinneka",
+    "isnine",
     "jbr",
     "juaraR",
     "gps",
