@@ -14,7 +14,7 @@ Harmoni Panorama Produktif adalah Project ke-15 PT Harmoni Group Indonesia di Ka
 
 Berapa luas kawasan dan jumlah kavling?
 
-Luas kawasan sekitar ±9 hektare dengan ±500 unit kavling, luas kavling mulai dari ±100 m². Ketersediaan unit mengikuti informasi resmi terbaru dari Developer.
+Luas kawasan sekitar ±9 hektare dengan 404 unit kavling, luas kavling mulai dari ±100 m². Ketersediaan unit mengikuti informasi resmi terbaru dari Developer.
 
 Siapa target konsumen proyek ini?
 

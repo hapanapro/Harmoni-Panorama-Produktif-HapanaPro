@@ -14,7 +14,7 @@ Waktu tempuh dari Jakarta\*
 
 Ketinggian, udara sejuk
 
-±9 Ha · ±500
+±9 Ha · ±404
 
 Luas kawasan · unit kavling
 

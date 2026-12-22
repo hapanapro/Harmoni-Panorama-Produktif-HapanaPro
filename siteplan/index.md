@@ -6,7 +6,7 @@ Pilih posisi terbaik
 
 # Siteplan Kawasan
 
-Kawasan ±9 hektare dengan ±500 unit kavling dalam lima blok bernama batu permata.
+Kawasan ±9 hektare dengan ±404 unit kavling dalam lima blok bernama batu permata.
 
 ![Siteplan resmi Harmoni Panorama Produktif dengan lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis](https://hapanapro.com/assets/img/siteplan-hapana.webp)
 

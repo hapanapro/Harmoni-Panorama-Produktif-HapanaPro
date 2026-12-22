@@ -18,7 +18,7 @@ Panorama untuk dinikmati, kebun produktif untuk dimiliki. Kavling mulai ±100 m�
 
 Luas kawasan
 
-±500
+±404
 
 Unit kavling
 
