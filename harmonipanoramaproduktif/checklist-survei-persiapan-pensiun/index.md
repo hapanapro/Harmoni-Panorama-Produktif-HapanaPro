@@ -53,6 +53,6 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 ## Baca juga
 
 *   [Hitung dulu: simulasi kavling untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-persiapan-pensiun/)
-*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-persiapan-pensiun/)
+*   [Lihat panoramanya langsung sebelum memilih kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
 *   [Belum punya rencana tempat menikmati masa pensiun? Saatnya punya kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
 *   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

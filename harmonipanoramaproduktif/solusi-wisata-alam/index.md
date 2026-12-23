@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-wisata-alam/)
-*   [Kavling mulai Rp49 juta untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/hard-selling-wisata-alam/)
-*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/soft-selling-wisata-alam/)
+*   [POV: akhir pekan Anda dimulai di sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
+*   [Kavling mulai Rp49 juta untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
+*   [Pelan-pelan saja, kenali dulu sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
 *   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

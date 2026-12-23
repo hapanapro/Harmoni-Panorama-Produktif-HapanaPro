@@ -53,6 +53,6 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 ## Baca juga
 
 *   [Hitung dulu: simulasi kavling untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pemula-legalitas/)
-*   [Lihat panoramanya langsung sebelum memilih pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-pemula-legalitas/)
+*   [Lihat panoramanya langsung sebelum memilih pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
 *   [Takut salah beli tanah? Saatnya punya pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
 *   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)

@@ -1,3 +1,10 @@
+# ===== Konsolidasi landing page duplikat (2026-12-23) =====
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^harmonipanoramaproduktif/(ajakan-survei|cek-fakta|cerita|hard-selling|perbandingan|soft-selling|viral-pov)-(.+?)(/index\.html)?/?$ /harmonipanoramaproduktif/solusi-$2/ [R=301,L]
+</IfModule>
+# ===== End konsolidasi =====
+
 # ===== Agent-ready =====
 
 

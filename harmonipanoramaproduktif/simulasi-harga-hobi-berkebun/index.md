@@ -188,7 +188,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/ajakan-survei-hobi-berkebun/)
+*   [Lihat panoramanya langsung sebelum memilih lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
 *   [Hobi berkebun tapi halaman rumah sempit? Saatnya punya lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [POV: akhir pekan Anda dimulai di lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/viral-pov-hobi-berkebun/)
+*   [POV: akhir pekan Anda dimulai di lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
 *   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
