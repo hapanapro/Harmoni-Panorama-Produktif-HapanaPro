@@ -87,7 +87,7 @@ Lokasinya di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari. Waktu 
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

@@ -8,7 +8,7 @@
 
   const OVERVIEW =
     "HAPANAPRO (Harmoni Panorama Produktif) adalah Project ke-15 PT Harmoni Group Indonesia di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat 16840. " +
-    "Konsep: Kebun + Property + Investasi. Kawasan ±9 hektare, ±500 kavling (mulai ±100 m2), ±350 mdpl, ±90 menit dari Jakarta. " +
+    "Konsep: Kebun + Property + Investasi. Kawasan ±9 hektare, ±404 kavling (mulai ±100 m2), ±350 mdpl, ±90 menit dari Jakarta. " +
     "Status tanah AJB dan SHM, Zona Kuning / PP3. Lima blok: Diamond, Ruby, Zamrud, Sapphire, Ametis. " +
     "Tidak ada jaminan hasil panen, pendapatan, atau keuntungan.";
 

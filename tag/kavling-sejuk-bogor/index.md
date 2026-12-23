@@ -87,7 +87,7 @@ Playground, taman, kolam renang dan monumen air mancur teko durian termasuk dala
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

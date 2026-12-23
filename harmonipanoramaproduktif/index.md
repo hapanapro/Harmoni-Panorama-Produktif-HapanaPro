@@ -97,7 +97,7 @@ Sudah termasuk BPHTB, PPh, SPPT, PPAT, dan AJB. Booking fee Rp5.000.000 untuk 7 
 
 ## Lokasi di Bogor Timur
 
-Kampung Karang Mulya, Desa Selawangi, Tanjungsari, Kabupaten Bogor 16840. Dekat Curug Cipamingkis, Wisata Legok Jamboe, Cafe Ki Demang, dan Villa Khayangan. Tersedia sekolah, masjid, puskesmas, dan minimarket di lingkungan sekitar. Kawasan ±9 ha berisi ±500 kavling, dengan kebun siap panen yang bisa dilihat langsung.
+Kampung Karang Mulya, Desa Selawangi, Tanjungsari, Kabupaten Bogor 16840. Dekat Curug Cipamingkis, Wisata Legok Jamboe, Cafe Ki Demang, dan Villa Khayangan. Tersedia sekolah, masjid, puskesmas, dan minimarket di lingkungan sekitar. Kawasan ±9 ha berisi ±404 kavling, dengan kebun siap panen yang bisa dilihat langsung.
 
 Minta titik lokasi
 

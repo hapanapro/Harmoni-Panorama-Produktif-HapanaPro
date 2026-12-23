@@ -87,7 +87,7 @@ Setelah booking, DP atau pelunasan dilakukan maksimal 7 hari. Bila ingin tenor l
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

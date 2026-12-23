@@ -9,7 +9,7 @@ Booking fee Rp5.000.000 mengurangi harga jual. Kavling hook dikenai tambahan Rp5
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

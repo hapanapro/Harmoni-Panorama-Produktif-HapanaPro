@@ -9,7 +9,7 @@ Sebelum tergoda angka, cek tiga hal: blok masih tersedia, dokumen sudah Anda lih
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

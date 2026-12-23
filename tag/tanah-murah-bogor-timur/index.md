@@ -87,7 +87,7 @@ Booking Rp5 juta dan DP 30%, lalu angsuran per bulan. Kavling hook tambah Rp5 ju
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

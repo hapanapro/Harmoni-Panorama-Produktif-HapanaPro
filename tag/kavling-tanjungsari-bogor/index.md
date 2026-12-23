@@ -87,7 +87,7 @@ Legok Jamboe, Curug Cipamingkis, Villa Khayangan dan Cafe Ki Demang berada di se
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

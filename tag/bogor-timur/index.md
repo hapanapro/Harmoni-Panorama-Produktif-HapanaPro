@@ -9,7 +9,7 @@ Di lingkungan sekitar tersedia sekolah, masjid, puskesmas dan minimarket. Untuk 
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

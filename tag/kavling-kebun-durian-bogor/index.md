@@ -9,7 +9,7 @@ Developer menyebut ada kebun siap panen sebagai gambaran lahan produktif. Saat s
 ## Kebun, panorama, dan fasilitas
 
 *   **±9 ha**luas kawasan
-*   **±500**unit kavling
+*   **±404**unit kavling
 *   **±350**meter di atas laut
 *   **±90 menit**dari Jakarta
 

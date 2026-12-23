@@ -20,7 +20,7 @@ Kebun produktif untuk dimiliki.
 
 Luas kawasan
 
-±500
+±404
 
 Unit kavling
 

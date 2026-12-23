@@ -10,7 +10,7 @@ Keterangan
 
 Luas kawasan
 
-±9 hektare, ±500 tanah
+±9 hektare, ±404 tanah
 
 Luas tanah
 
