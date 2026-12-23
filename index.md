@@ -2,7 +2,7 @@
 
 Project ke-15 PT Harmoni Group Indonesia
 
-# Tanah Kebun Duriandengan Masterpiece Alam
+# Harmoni Panorama Produktif: Tanah Kebun Durian dengan Masterpiece Alam
 
 Panorama untuk dinikmati, kebun produktif untuk dimiliki. Kavling mulai ±100 m² dengan status AJB dan SHM di kawasan sejuk ±350 MDPL, Bogor Timur.
 
