@@ -1,3 +1,13 @@
+# ===== Redirect slug artikel lama tanah ke kavling (2026-12-24) =====
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^artikel/tanah-kebun-bogor-timur(/index\.html)?/?$ /artikel/kavling-kebun-bogor-timur/ [R=301,L]
+  RewriteRule ^artikel/cicilan-tanah-bfi-syariah(/index\.html)?/?$ /artikel/cicilan-kavling-bfi-syariah/ [R=301,L]
+  RewriteRule ^artikel/harga-tanah-bogor-timur(/index\.html)?/?$ /artikel/harga-kavling-bogor-timur/ [R=301,L]
+  RewriteRule ^artikel/cara-beli-tanah-ajb-shm(/index\.html)?/?$ /artikel/cara-beli-kavling-ajb-shm/ [R=301,L]
+</IfModule>
+# ===== End redirect slug artikel =====
+
 # ===== Konsolidasi landing page duplikat (2026-12-23) =====
 <IfModule mod_rewrite.c>
   RewriteEngine On
