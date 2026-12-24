@@ -18,6 +18,14 @@ Terbuka untuk keluarga, investor, pemilik second home, dan kebutuhan lain sesuai
 
 ![Pemandangan gunung dari kawasan Harmoni Panorama Produktif](https://hapanapro.com/assets/img/view-gunung.webp)
 
+## Fakta Ringkas
+
+*   ±404 kavling kebun durian
+*   Kawasan ±9 hektare di Desa Selawangi, Tanjungsari, Bogor Timur
+*   Ketinggian ±350 MDPL dengan panorama pegunungan
+
+Pelajari lebih lanjut lewat [panduan memilih posisi kavling di siteplan](https://hapanapro.com/artikel/cara-memilih-posisi-kavling-di-siteplan/), [info jual tanah Bogor Timur](https://hapanapro.com/tag/jual-tanah-bogor-timur/), dan [panduan harga kavling Bogor Timur](https://hapanapro.com/artikel/harga-kavling-bogor-timur/).
+
 ## Legalitas & Tata Ruang
 
 ### AJB dan SHM
