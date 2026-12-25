@@ -8,7 +8,7 @@ Harga, booking, refund, legalitas, dan ketentuan penggunaan situs.
 
 Terakhir diperbarui: 12 Desember 2026
 
-Halaman ini menjelaskan ketentuan penggunaan situs hapanapro.com dan ketentuan umum pembelian kavling di Harmoni Panorama Produktif, Project ke-15 PT Harmoni Group Indonesia ("Developer"). Dengan menggunakan situs ini, Anda menyetujui ketentuan berikut.
+Halaman ini menjelaskan ketentuan penggunaan situs hapanapro.com dan ketentuan umum pembelian kavling di Harmoni Panorama Produktif, Project ke-15 PT Harmoni Grup Indonesia ("Developer"). Dengan menggunakan situs ini, Anda menyetujui ketentuan berikut.
 
 ## 1\. Sifat informasi
 
@@ -57,7 +57,7 @@ Hasil kebun bergantung pada jenis tanaman, perawatan, cuaca, dan kondisi pasar. 
 
 ## 9\. Konten dan hak cipta
 
-Teks, gambar, logo, dan materi lain pada situs ini milik PT Harmoni Group Indonesia atau digunakan dengan izin, dan tidak boleh disalin atau digunakan ulang tanpa persetujuan tertulis.
+Teks, gambar, logo, dan materi lain pada situs ini milik PT Harmoni Grup Indonesia atau digunakan dengan izin, dan tidak boleh disalin atau digunakan ulang tanpa persetujuan tertulis.
 
 ## 10\. Perubahan ketentuan
 

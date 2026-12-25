@@ -1,6 +1,6 @@
 ![tanah Kebun di Bogor Timur: Kenalan dengan HAPANAPRO](https://hapanapro.com/assets/img/artikel/tanah-kebun-bogor-timur.webp)
 
-Banyak orang ingin punya tempat untuk “pulang ke alam”: udaranya enak, pemandangannya lega, dan tanahnya bisa ditanami. Harmoni Panorama Produktif (HAPANAPRO) dirancang dari keinginan sederhana itu. Ini adalah proyek ke-15 PT Harmoni Group Indonesia, berupa tanah tanah di Desa Selawangi, Tanjungsari, Kabupaten Bogor.
+Banyak orang ingin punya tempat untuk “pulang ke alam”: udaranya enak, pemandangannya lega, dan tanahnya bisa ditanami. Harmoni Panorama Produktif (HAPANAPRO) dirancang dari keinginan sederhana itu. Ini adalah proyek ke-15 PT Harmoni Grup Indonesia, berupa tanah tanah di Desa Selawangi, Tanjungsari, Kabupaten Bogor.
 
 ## Gambaran singkat proyek
 

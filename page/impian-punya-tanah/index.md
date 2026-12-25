@@ -1,6 +1,6 @@
 ![Panorama kawasan Harmoni Panorama Produktif dengan kebun, fasilitas, dan latar pegunungan Bogor Timur](https://hapanapro.com/assets/img/hero-panorama.webp)
 
-Project ke-15 · PT Harmoni Group Indonesia
+Project ke-15 · PT Harmoni Grup Indonesia
 
 # Jangan Biarkan Impian Punya Tanah di Alam Terbuka Hanya Jadi Rencana.
 
@@ -92,13 +92,13 @@ Kawasan berada di ketinggian sekitar ±350 MDPL di Bogor Timur.
 
 Dikembangkan oleh developer
 
-## Dikembangkan oleh PT Harmoni Group Indonesia.
+## Dikembangkan oleh PT Harmoni Grup Indonesia.
 
-Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Group Indonesia. Informasi kawasan, pilihan tipe, dan dokumen dapat dikonsultasikan bersama tim serta diperiksa di kantor pusat developer.
+Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Grup Indonesia. Informasi kawasan, pilihan tipe, dan dokumen dapat dikonsultasikan bersama tim serta diperiksa di kantor pusat developer.
 
 15
 
-Project ke-15 PT Harmoni Group Indonesia
+Project ke-15 PT Harmoni Grup Indonesia
 
 ±9 Ha
 

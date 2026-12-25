@@ -74,15 +74,15 @@ Status dokumen yang disebutkan adalah AJB dan SHM. Dokumen dapat diperiksa di ka
 
 Dikembangkan oleh
 
-## PT Harmoni Group Indonesia
+## PT Harmoni Grup Indonesia
 
-Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Group Indonesia. Pengembangan kawasan ini membawa konsep kepemilikan kavling tanah dengan nilai tambah panorama alam dan kebun durian.
+Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Grup Indonesia. Pengembangan kawasan ini membawa konsep kepemilikan kavling tanah dengan nilai tambah panorama alam dan kebun durian.
 
 Project ke-15
 
 15
 
-Harmoni Panorama Produktif dalam rangkaian project PT Harmoni Group Indonesia.
+Harmoni Panorama Produktif dalam rangkaian project PT Harmoni Grup Indonesia.
 
 Apakah sesuai dengan rencana Anda?
 

@@ -1,6 +1,6 @@
 ![Panorama pegunungan berlayer di kawasan Harmoni Panorama Produktif, Bogor Timur](https://hapanapro.com/assets/img/hero-panorama.webp)
 
-Project ke-15 PT Harmoni Group Indonesia
+Project ke-15 PT Harmoni Grup Indonesia
 
 # Harmoni Panorama ProduktifTanah Kebun Durian dengan Masterpiece Alam
 

@@ -10,7 +10,7 @@ Informasi lengkap tentang lokasi, legalitas, harga, booking, dan konsep kebun pr
 
 Apa itu Harmoni Panorama Produktif?
 
-Harmoni Panorama Produktif adalah Project ke-15 PT Harmoni Group Indonesia di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat. Konsepnya memadukan kebun, property, dan investasi dalam kawasan beralam sejuk dengan panorama pegunungan. Fondasi produknya adalah kepemilikan kavling tanah berstatus AJB dan SHM.
+Harmoni Panorama Produktif adalah Project ke-15 PT Harmoni Grup Indonesia di Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat. Konsepnya memadukan kebun, property, dan investasi dalam kawasan beralam sejuk dengan panorama pegunungan. Fondasi produknya adalah kepemilikan kavling tanah berstatus AJB dan SHM.
 
 Berapa luas kawasan dan jumlah kavling?
 

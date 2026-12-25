@@ -36,7 +36,7 @@ Alamat lengkap
 
 ## Alamat Proyek
 
-**Harmoni Panorama Produktif** Project ke-15 PT Harmoni Group Indonesia Kampung Karang Mulya, Desa Selawangi Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur) Provinsi Jawa Barat, 16840
+**Harmoni Panorama Produktif** Project ke-15 PT Harmoni Grup Indonesia Kampung Karang Mulya, Desa Selawangi Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur) Provinsi Jawa Barat, 16840
 
 WhatsApp
 

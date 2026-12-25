@@ -8,7 +8,7 @@ Cara kami mengelola data pribadi yang Anda berikan.
 
 Terakhir diperbarui: 12 Desember 2026
 
-Kebijakan ini menjelaskan bagaimana PT Harmoni Group Indonesia, pengembang Harmoni Panorama Produktif, mengelola data pribadi yang Anda berikan melalui situs hapanapro.com dan kanal komunikasi kami.
+Kebijakan ini menjelaskan bagaimana PT Harmoni Grup Indonesia, pengembang Harmoni Panorama Produktif, mengelola data pribadi yang Anda berikan melalui situs hapanapro.com dan kanal komunikasi kami.
 
 ## 1\. Data yang kami kumpulkan
 
@@ -45,6 +45,6 @@ Kebijakan ini dapat diperbarui sewaktu-waktu. Versi terbaru selalu tersedia di h
 
 ## 8\. Kontak
 
-PT Harmoni Group Indonesia, email hapanapro@gmail.com, WhatsApp/telepon 0821-1999-881.
+PT Harmoni Grup Indonesia, email hapanapro@gmail.com, WhatsApp/telepon 0821-1999-881.
 
 Ada pertanyaan tentang halaman ini? Hubungi kami melalui halaman [Kontak](https://hapanapro.com/kontak/).

@@ -60,9 +60,9 @@ Informasi fasilitas dan kondisi aktual kawasan sebaiknya diperiksa langsung saat
 
 Dikembangkan oleh
 
-## PT Harmoni Group Indonesia
+## PT Harmoni Grup Indonesia
 
-Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Group Indonesia. Sebelum mengambil keputusan, calon pembeli dapat meminta informasi dan memeriksa dokumen yang tersedia di kantor pusat Harmoni Group.
+Harmoni Panorama Produktif merupakan project ke-15 PT Harmoni Grup Indonesia. Sebelum mengambil keputusan, calon pembeli dapat meminta informasi dan memeriksa dokumen yang tersedia di kantor pusat Harmoni Group.
 
 Project ke-15 · Harmoni Panorama Produktif
 

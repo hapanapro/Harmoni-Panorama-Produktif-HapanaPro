@@ -4,7 +4,7 @@ Mengenal proyek
 
 # Tentang Harmoni Panorama Produktif
 
-Project ke-15 PT Harmoni Group Indonesia, memadukan kebun, property, dan investasi dalam satu kawasan beralam sejuk.
+Project ke-15 PT Harmoni Grup Indonesia, memadukan kebun, property, dan investasi dalam satu kawasan beralam sejuk.
 
 Arti nama
 
