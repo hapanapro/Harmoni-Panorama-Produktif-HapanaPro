@@ -1,10 +1,10 @@
-![Harmoni Panorama Produktif](https://hapanapro.com/assets/img/hero-panorama.webp)
+![Harmoni Panorama Produktif](https://hapanapro.com/assets/img/foto-terbaru/blok-kavling-harmoni-panorama-produktif.webp)
 
 [Beranda](https://hapanapro.com/) / Siteplan
 
 Pilih posisi terbaik
 
-# Siteplan Kawasan
+# Siteplan Harmoni Panorama Produktif
 
 Kawasan ±9 hektare dengan ±404 unit kavling dalam lima blok bernama batu permata.
 
@@ -81,3 +81,9 @@ Refund
 Apabila terjadi refund, dikenakan biaya administrasi Rp500.000. Ketentuan disampaikan utuh sebelum booking dilakukan.
 
 [Jadwalkan Survei](https://hapanapro.com/hubungi-kami/)
+
+## Panduan Memilih Posisi Kavling
+
+- [Cara memilih posisi kavling di siteplan](https://hapanapro.com/artikel/cara-memilih-posisi-kavling-di-siteplan/)
+- [Apa yang dicek saat survei kavling](https://hapanapro.com/artikel/apa-yang-dicek-saat-survei-kavling/)
+- [Info harga Harmoni Panorama Produktif](https://hapanapro.com/tag/harmoni-panorama-produktif/)
