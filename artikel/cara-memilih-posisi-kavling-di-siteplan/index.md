@@ -1,4 +1,6 @@
-![Siteplan Harmoni Panorama Produktif](https://hapanapro.com/assets/img/siteplan-hapana.webp)
+![Siteplan Harmoni Panorama Produktif untuk memilih posisi kavling](https://hapanapro.com/assets/img/siteplan-hapana.webp)
+
+Dua kavling dengan luas sama bisa terasa sangat berbeda hanya karena posisinya. Panduan ini membantu Anda membaca siteplan [Harmoni Panorama Produktif, situs resmi proyek di hapanapro.com](https://hapanapro.com/), sebelum memutuskan booking.
 
 ## Mulai dari kebutuhan, bukan dari warna blok
 
@@ -20,18 +22,22 @@ Panorama adalah nilai utama kawasan di Desa Selawangi, Tanjungsari, Bogor Timur 
 
 Booking fee sebesar Rp5.000.000 berlaku 7 hari dan mengurangi harga jual, lalu DP 30% atau pelunasan dilakukan maksimal 7 hari setelah booking. Sebelum membayar, tanyakan: nomor bidang dan bloknya apa, total harga termasuk komponen apa saja, status legalitas AJB & SHM untuk unit itu, skema bayar yang dipilih (cash keras, cicilan 3 atau 6 bulan, atau BFI Syariah 1–4 tahun), dan ketentuan refund bila batal. Jawaban yang jelas dan tertulis membuat keputusan jauh lebih tenang.
 
+![Panorama pegunungan dari kawasan Harmoni Panorama Produktif](https://hapanapro.com/assets/img/foto-terbaru/blok-kavling-harmoni-panorama-produktif.webp)
+
 ## Pertanyaan yang sering ditanyakan
 
-Apa itu kavling hook?
+Apa itu kavling hook?▸
 
 Kavling di posisi sudut atau pertemuan jalan. Di Harmoni Panorama Produktif, posisi hook dikenai tambahan Rp5.000.000; pastikan tertulis di rincian harga sebelum booking.
 
-Apakah posisi dengan view terbaik selalu paling mahal?
+Apakah posisi dengan view terbaik selalu paling mahal?▸
 
 Harga mengikuti bloknya, Rp490.000–Rp890.000/m² untuk cash keras. View, posisi jalan, dan ketersediaan unit tetap perlu dicek langsung saat survei, bukan hanya dari gambar siteplan.
 
-Bolehkah memilih nomor kavling tertentu?
+Bolehkah memilih nomor kavling tertentu?▸
 
 Tanyakan ketersediaan nomor bidang ke marketing dan cocokkan dengan siteplan terbaru, karena unit yang sudah terbooking tidak bisa dipilih lagi.
 
-Situs resmi: [Harmoni Panorama Produktif](https://hapanapro.com/) · [Siteplan](https://hapanapro.com/siteplan/)
+Ingin mencocokkan siteplan dengan kondisi aslinya?
+
+[Lihat siteplan resmi](https://hapanapro.com/siteplan/)

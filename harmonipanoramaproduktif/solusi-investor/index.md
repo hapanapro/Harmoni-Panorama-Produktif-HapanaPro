@@ -51,7 +51,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [Kavling mulai Rp49 juta untuk pencari aset](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [Pelan-pelan saja, kenali dulu aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk investor](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-investor/)
+*   [Checklist survei untuk investor](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-investor/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

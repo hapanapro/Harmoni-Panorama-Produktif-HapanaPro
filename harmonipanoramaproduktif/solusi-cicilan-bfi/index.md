@@ -113,7 +113,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [Kavling mulai Rp49 juta untuk pembeli cicilan 1 sampai 4 tahun](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [Pelan-pelan saja, kenali dulu kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pembeli cicilan BFI](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-cicilan-bfi/)
+*   [Checklist survei untuk pembeli cicilan BFI](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-cicilan-bfi/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

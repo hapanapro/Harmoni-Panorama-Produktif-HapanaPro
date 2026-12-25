@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
-*   [Kavling mulai Rp49 juta untuk calon pensiunan](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
-*   [Pelan-pelan saja, kenali dulu kebun tenang untuk hari tua](https://hapanapro.com/harmonipanoramaproduktif/solusi-persiapan-pensiun/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk persiapan pensiun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-persiapan-pensiun/)
+*   [Checklist survei untuk persiapan pensiun](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-persiapan-pensiun/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

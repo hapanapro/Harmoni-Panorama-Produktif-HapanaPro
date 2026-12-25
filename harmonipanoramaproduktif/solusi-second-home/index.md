@@ -51,7 +51,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Kavling mulai Rp49 juta untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Pelan-pelan saja, kenali dulu lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk second home](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-second-home/)
+*   [Checklist survei untuk second home](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-second-home/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

@@ -52,7 +52,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk pemilik second home](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-second-home/)
-*   [Lihat panoramanya langsung sebelum memilih lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Butuh suasana lain di luar rumah utama? Saatnya punya lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk second home](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-second-home/)
+*   [Solusi untuk second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

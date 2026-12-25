@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [Kavling mulai Rp49 juta untuk keluarga muda](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [Pelan-pelan saja, kenali dulu kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk keluarga](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-keluarga/)
+*   [Checklist survei untuk keluarga](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-keluarga/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

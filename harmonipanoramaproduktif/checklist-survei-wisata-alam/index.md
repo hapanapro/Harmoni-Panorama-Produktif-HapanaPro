@@ -52,7 +52,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk penikmat alam](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-wisata-alam/)
-*   [Lihat panoramanya langsung sebelum memilih sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
-*   [Selalu harus antre dan menyewa untuk menikmati pemandangan? Saatnya punya sudut pemandangan milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pecinta wisata alam](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-wisata-alam/)
+*   [Solusi untuk pecinta wisata alam](https://hapanapro.com/harmonipanoramaproduktif/solusi-wisata-alam/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

@@ -2,7 +2,7 @@
 
 Project ke-15 PT Harmoni Group Indonesia
 
-# Harmoni Panorama Produktif: Tanah Kebun Durian dengan Masterpiece Alam
+# Harmoni Panorama ProduktifTanah Kebun Durian dengan Masterpiece Alam
 
 Panorama untuk dinikmati, kebun produktif untuk dimiliki. Kavling mulai ±100 m² dengan status AJB dan SHM di kawasan sejuk ±350 MDPL, Bogor Timur.
 
@@ -56,7 +56,7 @@ Pilih Tipe sesuai kebutuhan, posisi kavling, dan preferensi Anda. Harga per m² 
 
 [Semua Tipe](https://hapanapro.com/siteplan/)
 
-[![Tipe Diamond (Tipe 1) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/diamond.webp)
+[![Tipe Diamond (Tipe 1) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/tipe-diamond.webp)
 
 Tipe 1
 
@@ -66,7 +66,7 @@ Rp890.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](https://hapanapro.com/siteplan/)[![Tipe Ruby (Tipe 2) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/ruby.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Ruby (Tipe 2) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/tipe-ruby.webp)
 
 Tipe 2
 
@@ -76,7 +76,7 @@ Rp790.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](https://hapanapro.com/siteplan/)[![Tipe Zamrud (Tipe 3) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Zamrud (Tipe 3) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/tipe-zamrud.webp)
 
 Tipe 3
 
@@ -86,7 +86,7 @@ Rp690.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](https://hapanapro.com/siteplan/)[![Tipe Sapphire (Tipe 4) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Sapphire (Tipe 4) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/tipe-sapphire.webp)
 
 Tipe 4
 
@@ -96,7 +96,7 @@ Rp590.000 /m² (Cash Keras)
 
 Lihat Siteplan
 
-](https://hapanapro.com/siteplan/)[![Tipe Ametis (Tipe 5) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/on-progres.webp)
+](https://hapanapro.com/siteplan/)[![Tipe Ametis (Tipe 5) Harmoni Panorama Produktif](https://hapanapro.com/assets/img/type/tipe-ametis.webp)
 
 Tipe 5
 

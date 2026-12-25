@@ -188,7 +188,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [Bingung mengajak anak ke ruang terbuka? Saatnya punya kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [POV: akhir pekan Anda dimulai di kebun keluarga milik sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Checklist survei untuk keluarga](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-keluarga/)
+*   [Solusi untuk keluarga](https://hapanapro.com/harmonipanoramaproduktif/solusi-keluarga/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [Kavling mulai Rp49 juta untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [Pelan-pelan saja, kenali dulu lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-hobi-berkebun/)
+*   [Checklist survei untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-hobi-berkebun/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

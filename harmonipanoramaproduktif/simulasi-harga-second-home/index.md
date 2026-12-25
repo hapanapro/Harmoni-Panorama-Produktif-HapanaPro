@@ -188,7 +188,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Butuh suasana lain di luar rumah utama? Saatnya punya lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [POV: akhir pekan Anda dimulai di lahan untuk rencana second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Checklist survei untuk second home](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-second-home/)
+*   [Solusi untuk second home](https://hapanapro.com/harmonipanoramaproduktif/solusi-second-home/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

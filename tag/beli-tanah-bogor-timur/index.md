@@ -1,15 +1,88 @@
-# Beli Tanah Bogor Timur, Kavling Kebun Mulai Rp49 Juta
+## Cara beli tanah di Tanjungsari yang tenang dan terukur
 
-Beli tanah Bogor Timur di [Harmoni Panorama Produktif](https://hapanapro.com/), Desa Selawangi, Tanjungsari: kawasan ±9 hektare, ±404 kavling, ±350 MDPL, legalitas AJB & SHM.
+Harmoni Panorama Produktif adalah kawasan kavling kebun produktif seluas ±9 hektare dengan ±404 kavling di Desa Selawangi, Tanjungsari, Bogor Timur, di ketinggian ±350 MDPL. Anda membeli tanah dengan panorama pegunungan, konsep kebun produktif, dan legalitas AJB & SHM dalam satu kawasan yang tertata. Urutannya sederhana: tanya unit yang tersedia, survei dan cocokkan patok batasnya, periksa dokumen, baru booking. Ini halaman resmi proyek di [hapanapro.com](https://hapanapro.com/); cocokkan selalu harga dan ketersediaan unit dengan price list resmi terbaru.
 
-## Harga per blok (cash keras)
+*   **±9 ha** luas kawasan
+*   **±404** unit kavling
+*   **±350 MDPL** udara sejuk pegunungan
+*   **AJB & SHM** legalitas tanah
 
-- Diamond Rp890.000/m² · 100 m² Rp89.000.000
-- Ruby Rp790.000/m² · 100 m² Rp79.000.000
-- Zamrud Rp690.000/m² · 100 m² Rp69.000.000
-- Sapphire Rp590.000/m² · 100 m² Rp59.000.000
-- Ametis Rp490.000/m² · 100 m² Rp49.000.000
+## Harga beli tanah Bogor Timur per blok
 
-Booking Rp5.000.000, DP 30%, cicilan 3 atau 6 bulan, atau BFI Syariah 1–4 tahun. Survei dulu, cocokkan patok batas dan dokumen, baru booking. Hasil kebun dan kenaikan nilai tanah tidak dijamin.
+*   ### Diamond
+    
+    Rp890.000
+    
+    per m², cash keras
+    
+    [Cek stok Diamond](https://wa.me/6282310779907?text=Halo%20Tita%2C%20apakah%20blok%20Diamond%20masih%20tersedia%3F%20%28beli%20tanah%20Bogor%20Timur%29)
+*   ### Ruby
+    
+    Rp790.000
+    
+    per m², cash keras
+    
+    [Cek stok Ruby](https://wa.me/6282310779907?text=Halo%20Tita%2C%20apakah%20blok%20Ruby%20masih%20tersedia%3F%20%28beli%20tanah%20Bogor%20Timur%29)
+*   ### Zamrud
+    
+    Rp690.000
+    
+    per m², cash keras
+    
+    [Cek stok Zamrud](https://wa.me/6282310779907?text=Halo%20Tita%2C%20apakah%20blok%20Zamrud%20masih%20tersedia%3F%20%28beli%20tanah%20Bogor%20Timur%29)
+*   ### Sapphire
+    
+    Rp590.000
+    
+    per m², cash keras
+    
+    [Cek stok Sapphire](https://wa.me/6282310779907?text=Halo%20Tita%2C%20apakah%20blok%20Sapphire%20masih%20tersedia%3F%20%28beli%20tanah%20Bogor%20Timur%29)
+*   ### Ametis
+    
+    Rp490.000
+    
+    per m², cash keras
+    
+    [Cek stok Ametis](https://wa.me/6282310779907?text=Halo%20Tita%2C%20apakah%20blok%20Ametis%20masih%20tersedia%3F%20%28beli%20tanah%20Bogor%20Timur%29)
 
-Baca juga: [apa saja yang dicek saat survei kavling](../../artikel/apa-yang-dicek-saat-survei-kavling/).
+Harga cash keras per m². Booking Rp5.000.000, DP 30%, cicilan 3 atau 6 bulan, atau BFI Syariah 1–4 tahun. Kavling hook tambah Rp5.000.000. Harga dan stok mengikuti price list resmi terbaru.
+
+## Survei dulu, baru putuskan
+
+Lihat posisi bidang, patok batas, jalan kawasan, dan arah view-nya langsung di lokasi. Baca juga panduan [apa saja yang dicek saat survei kavling](https://hapanapro.com/artikel/apa-yang-dicek-saat-survei-kavling/) agar survei Anda lebih terarah.
+
+[Jadwalkan survei](https://wa.me/6282310779907?text=Halo%20Tita%2C%20saya%20ingin%20jadwal%20survei%20tanah%20Bogor%20Timur.)
+
+![Kebun di kawasan tanah Bogor Timur](https://hapanapro.com/assets/img/kebun-durian.webp)
+
+## Pertanyaan seputar beli tanah Bogor Timur
+
+Berapa harga beli tanah di Bogor Timur ini?›
+
+Harga cash keras Rp490.000–Rp890.000/m² tergantung blok. Untuk kavling 100 m², totalnya mulai Rp49.000.000 di blok Ametis sampai Rp89.000.000 di blok Diamond.
+
+Apakah bisa dicicil?›
+
+Bisa. Booking Rp5.000.000, DP 30%, lalu cicilan developer 3 atau 6 bulan, atau pembiayaan BFI Syariah dengan tenor 1–4 tahun sesuai persetujuan pihak pembiayaan.
+
+Apa status legalitas tanahnya?›
+
+AJB dan SHM (Sertifikat Hak Milik). Dokumen dapat diperiksa di kantor pusat Harmoni Group sebelum transaksi.
+
+Di mana lokasinya?›
+
+Kampung Karang Mulya, Desa Selawangi, Kecamatan Tanjungsari, Kabupaten Bogor (Bogor Timur), Jawa Barat 16840.
+
+Apakah hasil kebun dijamin?›
+
+Tidak. Hasil panen, pendapatan, dan kenaikan nilai tanah tidak dijanjikan.
+
+## Pilih marketing, tentukan hari survei
+
+*   [Agus Muhtar — Chat WhatsApp](https://wa.me/628567313143?text=Halo%20Agus%2C%20saya%20ingin%20survei%20kavling%20%28beli%20tanah%20Bogor%20Timur%29.)
+*   [Tita Rosliana — Chat WhatsApp](https://wa.me/6282310779907?text=Halo%20Tita%2C%20saya%20ingin%20survei%20kavling%20%28beli%20tanah%20Bogor%20Timur%29.)
+*   [Fitriani Hrelisera — Chat WhatsApp](https://wa.me/6285211300632?text=Halo%20Fitriani%2C%20saya%20ingin%20survei%20kavling%20%28beli%20tanah%20Bogor%20Timur%29.)
+*   [Maulana Reza — Chat WhatsApp](https://wa.me/6281388495699?text=Halo%20Maulana%2C%20saya%20ingin%20survei%20kavling%20%28beli%20tanah%20Bogor%20Timur%29.)
+*   [Rusdin — Chat WhatsApp](https://wa.me/6281213472159?text=Halo%20Rusdin%2C%20saya%20ingin%20survei%20kavling%20%28beli%20tanah%20Bogor%20Timur%29.)
+
+Halaman terkait: [situs resmi Harmoni Panorama Produktif](https://hapanapro.com/) · [tanah murah Bogor Timur](https://hapanapro.com/tag/tanah-murah-bogor-timur/) · [kavling Tanjungsari Bogor](https://hapanapro.com/tag/kavling-tanjungsari-bogor/)

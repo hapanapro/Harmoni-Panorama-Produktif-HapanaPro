@@ -51,7 +51,7 @@ Agus Muhtar siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
-*   [Kavling mulai Rp49 juta untuk pembeli tanah pertama](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
-*   [Pelan-pelan saja, kenali dulu pembelian yang dipahami sebelum dibayar](https://hapanapro.com/harmonipanoramaproduktif/solusi-pemula-legalitas/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pemula soal legalitas](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pemula-legalitas/)
+*   [Checklist survei untuk pemula soal legalitas](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pemula-legalitas/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

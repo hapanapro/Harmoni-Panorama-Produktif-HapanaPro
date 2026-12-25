@@ -188,7 +188,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [Ingin menyimpan uang dalam bentuk aset nyata? Saatnya punya aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [POV: akhir pekan Anda dimulai di aset tanah dengan legalitas yang bisa dicek](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Checklist survei untuk investor](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-investor/)
+*   [Solusi untuk investor](https://hapanapro.com/harmonipanoramaproduktif/solusi-investor/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

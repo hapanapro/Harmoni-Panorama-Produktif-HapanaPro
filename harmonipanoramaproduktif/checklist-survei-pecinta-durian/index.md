@@ -52,7 +52,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pecinta-durian/)
-*   [Lihat panoramanya langsung sebelum memilih suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
-*   [Selama ini hanya bisa membeli buah di pinggir jalan? Saatnya punya suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pecinta-durian/)
+*   [Solusi untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

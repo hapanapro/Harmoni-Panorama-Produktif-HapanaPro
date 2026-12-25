@@ -188,7 +188,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [Ingin punya tanah tapi dananya belum penuh? Saatnya punya kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [POV: akhir pekan Anda dimulai di kavling dengan angsuran tetap](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Checklist survei untuk pembeli cicilan BFI](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-cicilan-bfi/)
+*   [Solusi untuk pembeli cicilan BFI](https://hapanapro.com/harmonipanoramaproduktif/solusi-cicilan-bfi/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

@@ -51,7 +51,7 @@ Tita Rosliana siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [Kavling mulai Rp49 juta untuk karyawan kota](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [Pelan-pelan saja, kenali dulu tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk karyawan](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-karyawan/)
+*   [Checklist survei untuk karyawan](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-karyawan/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

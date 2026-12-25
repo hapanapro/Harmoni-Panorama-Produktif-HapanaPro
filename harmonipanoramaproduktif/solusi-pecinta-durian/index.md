@@ -51,7 +51,7 @@ Fitriani Hrelisera siap membantu. Tanyakan unit yang masih tersedia dan jadwal s
 
 ## Baca juga
 
-*   [POV: akhir pekan Anda dimulai di suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
-*   [Kavling mulai Rp49 juta untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
-*   [Pelan-pelan saja, kenali dulu suasana kebun durian yang bisa Anda lihat sendiri](https://hapanapro.com/harmonipanoramaproduktif/solusi-pecinta-durian/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-pecinta-durian/)
+*   [Checklist survei untuk pecinta durian](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-pecinta-durian/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

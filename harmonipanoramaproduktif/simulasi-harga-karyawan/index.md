@@ -188,7 +188,7 @@ Rusdin siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Lihat panoramanya langsung sebelum memilih tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [Penat dengan macet dan layar kerja? Saatnya punya tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [POV: akhir pekan Anda dimulai di tempat jeda di akhir pekan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Checklist survei untuk karyawan](https://hapanapro.com/harmonipanoramaproduktif/checklist-survei-karyawan/)
+*   [Solusi untuk karyawan](https://hapanapro.com/harmonipanoramaproduktif/solusi-karyawan/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

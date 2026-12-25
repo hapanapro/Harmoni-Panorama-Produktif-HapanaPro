@@ -52,7 +52,7 @@ Maulana Reza siap membantu. Tanyakan unit yang masih tersedia dan jadwal survei.
 
 ## Baca juga
 
-*   [Hitung dulu: simulasi kavling untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-hobi-berkebun/)
-*   [Lihat panoramanya langsung sebelum memilih lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [Hobi berkebun tapi halaman rumah sempit? Saatnya punya lahan mulai ±100 m² untuk berkebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
-*   [Semua halaman](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Simulasi harga untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/simulasi-harga-hobi-berkebun/)
+*   [Solusi untuk pencinta kebun](https://hapanapro.com/harmonipanoramaproduktif/solusi-hobi-berkebun/)
+*   [Semua halaman panduan](https://hapanapro.com/harmonipanoramaproduktif/)
+*   [Situs resmi Harmoni Panorama Produktif](https://hapanapro.com/)

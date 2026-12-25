@@ -80,10 +80,8 @@ Refund
 
 Apabila terjadi refund, dikenakan biaya administrasi Rp500.000. Ketentuan disampaikan utuh sebelum booking dilakukan.
 
-[Jadwalkan Survei](https://hapanapro.com/hubungi-kami/)
-
 ## Panduan Memilih Posisi Kavling
 
-- [Cara memilih posisi kavling di siteplan](https://hapanapro.com/artikel/cara-memilih-posisi-kavling-di-siteplan/)
-- [Apa yang dicek saat survei kavling](https://hapanapro.com/artikel/apa-yang-dicek-saat-survei-kavling/)
-- [Info harga Harmoni Panorama Produktif](https://hapanapro.com/tag/harmoni-panorama-produktif/)
+Sebelum menentukan blok dan nomor kavling, baca panduan kami: [cara memilih posisi kavling di siteplan](https://hapanapro.com/artikel/cara-memilih-posisi-kavling-di-siteplan/) dan [apa yang dicek saat survei kavling](https://hapanapro.com/artikel/apa-yang-dicek-saat-survei-kavling/). Info harga kawasan juga tersedia di [info harga Harmoni Panorama Produktif](https://hapanapro.com/tag/harmoni-panorama-produktif/).
+
+[Jadwalkan Survei](https://hapanapro.com/hubungi-kami/)
