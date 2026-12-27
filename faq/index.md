@@ -91,3 +91,12 @@ Fasilitas: kolam renang, playground, taman, modular modern, mushola, toilet, dan
 Tanyakan langsung kepada tim kami.
 
 [Tanya via WhatsApp](https://wa.me/628211999881?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Harmoni%20Panorama%20Produktif.)
+
+
+## Baca panduan
+
+- [Harga kavling di Bogor Timur](https://hapanapro.com/artikel/harga-kavling-bogor-timur/)
+- [Cara beli kavling AJB dan SHM](https://hapanapro.com/artikel/cara-beli-kavling-ajb-shm/)
+- [Apa saja yang dicek saat survei kavling](https://hapanapro.com/artikel/apa-yang-dicek-saat-survei-kavling/)
+- [Kavling hook atau sudut: kelebihan dan kekurangan](https://hapanapro.com/artikel/kavling-hook-sudut-kelebihan-kekurangan/)
+- [Cara kerja booking fee kavling](https://hapanapro.com/artikel/booking-fee-kavling-cara-kerja/)
