@@ -2,7 +2,7 @@
 
 Masterpiece alam
 
-# Galeri Foto Harmoni Panorama Produktif, Bogor Timur
+# Galeri Harmoni Panorama Produktif
 
 Panorama, kebun, dan fasilitas kawasan dalam satu galeri.
 
