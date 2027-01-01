@@ -1,5 +1,14 @@
 [Beranda](https://hapanapro.com/) / Gallery
 
+- ![Monumen air mancur durian Harmoni Panorama Produktif Bogor Timur](../assets/img/foto-terbaru/monumen-air-mancur-durian-harmoni-panorama-produktif.webp)
+- ![Rombongan survei kavling Harmoni Panorama Produktif melihat view gunung](../assets/img/foto-terbaru/rombongan-survei-kavling-harmoni-panorama-produktif.webp)
+- ![View gunung berlapis dari jalan cor Harmoni Panorama Produktif](../assets/img/foto-terbaru/view-gunung-berlapis-harmoni-panorama-produktif.webp)
+- ![Suasana survei di gazebo Harmoni Panorama Produktif Bogor Timur](../assets/img/foto-terbaru/suasana-survei-gazebo-harmoni-panorama-produktif.webp)
+- ![Jalan cor kavling Harmoni Panorama Produktif Bogor Timur](../assets/img/foto-terbaru/jalan-cor-kavling-harmoni-panorama-produktif-bogor-timur.webp)
+- ![Suasana pagi berkabut di Harmoni Panorama Produktif](../assets/img/foto-terbaru/suasana-pagi-berkabut-harmoni-panorama-produktif.webp)
+- ![Gazebo dengan view gunung berkabut Harmoni Panorama Produktif](../assets/img/foto-terbaru/gazebo-view-gunung-berkabut-harmoni-panorama-produktif.webp)
+- ![Panorama pagi Harmoni Panorama Produktif Bogor Timur](../assets/img/foto-terbaru/panorama-pagi-harmoni-panorama-produktif-bogor-timur.webp)
+
 Masterpiece alam
 
 # Galeri Harmoni Panorama Produktif
